@@ -1,0 +1,14 @@
+# Database credentials
+config/db.php
+
+# Uploaded files (the .htaccess files stay, see below)
+uploads/assignment-files/*
+uploads/student-submissions/*
+!uploads/assignment-files/.htaccess
+!uploads/student-submissions/.htaccess
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

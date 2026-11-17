@@ -1,0 +1,6997 @@
+
+body {
+    background-color: #eaf2ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #173b70;
+    font-size: 40px;
+}
+
+h2 {
+    color: #2463b4;
+}
+
+p {
+    color: #444444;
+    font-size: 18px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+}
+
+.navbar {
+    background-color: #142d50;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #f5c76b;
+}
+
+
+body {
+    
+
+background-image: url("../images/university.png");
+background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+
+
+
+
+
+
+
+
+.services {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    color: #173b70;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.services h2 {
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.services {
+    background-color: rgba(20, 45, 80, 0.85);
+    padding: 25px 30px 35px;
+    margin: 20px auto 30px;
+    width: 85%;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.services h2 {
+    color: white;
+    font-size: 28px;
+    margin: 0 0 25px;
+    text-shadow: none;
+}
+
+
+
+
+
+
+
+/* Login Page */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Student Dashboard */
+
+.dashboard {
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.dashboard h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.dashboard > p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* My Courses Page */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.courses-page {
+    background: #eaf2ff;
+    background-image: none;
+}
+
+.dashboard-page {
+    background-image: url("../images/university.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+
+
+/* Weekly Class Schedule */
+
+.schedule-page {
+    background: #eaf2ff;
+    background-image: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Course colors */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Assignments & Exams Page */
+
+.assignments-page {
+    background-color: #eef4fb;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Task Status Colors */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* GPA Calculator Page */
+
+.gpa-page {
+    background-color: #eef4fb;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.calculate-btn {
+    background-color: #f4b400;
+    color: #17365d;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calculate-btn:hover {
+    background-color: #e0a500;
+}
+
+.gpa-result {
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #17365d;
+}
+
+#gpa-value {
+    color: #16a34a;
+}
+
+/* GPA Calculator Improvements */
+
+
+
+
+
+
+
+
+
+.add-course-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.add-course-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.remove-course {
+    background-color: #fee2e2;
+    color: #dc2626;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.remove-course:hover {
+    background-color: #fecaca;
+}
+
+.gpa-result {
+    background-color: #f0fdf4;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #17365d;
+}
+
+#gpa-value {
+    color: #16a34a;
+    font-size: 30px;
+}
+
+
+/* =================================
+   GPA CALCULATOR PAGE
+================================= */
+
+/* Page Background */
+
+body.gpa-page {
+    background-color: #f7faff;
+    background-image: url("../images/gpa-background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Page Section */
+
+
+
+/* Page Title */
+
+
+
+/* Main Calculator Box */
+
+
+
+/* Section Headings */
+
+
+
+/* Labels */
+
+
+
+/* Current GPA and Credit Hours */
+
+
+
+/* Courses Table */
+
+
+
+
+
+
+
+
+
+/* Add Course Button */
+
+.gpa-page .add-course-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px 5px;
+}
+
+/* Calculate Button */
+
+.gpa-page .calculate-btn {
+    background-color: #f8b900;
+    color: #17365d;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px 5px;
+    font-weight: bold;
+}
+
+/* Remove Button */
+
+.gpa-page .remove-course {
+    background-color: #fee2e2;
+    color: #dc2626;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* GPA Result */
+
+.gpa-page .gpa-result {
+    background-color: #f0fdf4;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    text-align: center;
+    color: #17365d;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.gpa-page #gpa-value {
+    color: #16a34a;
+    font-size: 28px;
+}
+
+/* Responsive Design */
+
+
+
+@media (max-width: 768px) {
+    body.gpa-page {
+        background-size: cover;
+        background-position: center;
+    }
+
+    
+
+    
+
+    
+}
+
+/* Assignments & Exams Background */
+
+body.assignments-page {
+    background-color: #f7faff;
+    background-image: url("../images/assignments-background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Assignments Page Layout */
+
+.assignments-page table {
+    width: 58%;
+    margin-left: 2%;
+    margin-right: auto;
+    table-layout: fixed;
+}
+
+.assignments-page th,
+.assignments-page td {
+    padding: 14px 8px;
+    font-size: 14px;
+    overflow-wrap: break-word;
+}
+
+.assignments-page h1,
+.assignments-page .assignments-section > p {
+    width: 58%;
+    margin-left: 2%;
+    margin-right: auto;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .assignments-page table {
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .assignments-page h1,
+    .assignments-page .assignments-section > p {
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+/* Move Assignments Table to the Left */
+
+.assignments-page table {
+    position: relative;
+    left: -60px;
+}
+
+/* Academic Transcript Page */
+
+body.transcript-page {
+    background: #f3f7fc;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Course Registration Page */
+
+body.registration-page {
+    background: #f3f7fc;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Doctor Dashboard Cards */
+
+
+
+
+
+
+
+/* Doctor My Courses Page */
+
+body.doctor-courses-page {
+    background: #f3f7fc;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+.doctor-courses-table-wrapper {
+    overflow-x: auto;
+}
+
+.doctor-courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.doctor-courses-table th {
+    background: #245a9c;
+    color: white;
+    padding: 15px 10px;
+}
+
+.doctor-courses-table td {
+    padding: 17px 10px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.doctor-courses-table tbody tr:nth-child(even) {
+    background: #f5f8fc;
+}
+
+.view-students-btn {
+    display: inline-block;
+    background: #3678bc;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.view-students-btn:hover {
+    background: #245a9c;
+}
+
+
+
+/* Doctor Students Page */
+
+body.doctor-students-page {
+    background: #f3f7fc;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.doctor-students-table-wrapper {
+    overflow-x: auto;
+}
+
+.doctor-students-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.doctor-students-table th {
+    background: #245a9c;
+    color: white;
+    padding: 15px;
+}
+
+.doctor-students-table td {
+    padding: 16px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.doctor-students-table tbody tr:nth-child(even) {
+    background: #f5f8fc;
+}
+
+.back-courses-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #3678bc;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.back-courses-btn:hover {
+    background: #245a9c;
+}
+
+
+
+/* Manage Assignments Page */
+
+body.manage-assignments-page {
+    background: #f3f7fc;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Assignment Form */
+
+.assignment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.assignment-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.assignment-form-group label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.assignment-form-group input,
+.assignment-form-group select,
+.assignment-form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+    background: white;
+    color: #334155;
+}
+
+.assignment-form-group textarea {
+    resize: vertical;
+}
+
+.assignment-form-group input:focus,
+.assignment-form-group select:focus,
+.assignment-form-group textarea:focus {
+    outline: none;
+    border-color: #3678bc;
+}
+
+.assignment-form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.create-assignment-btn {
+    background: #3678bc;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.create-assignment-btn:hover {
+    background: #245a9c;
+}
+
+/* Assignments Table */
+
+.manage-assignments-table-wrapper {
+    overflow-x: auto;
+}
+
+.manage-assignments-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.manage-assignments-table th {
+    background: #245a9c;
+    color: white;
+    padding: 15px 10px;
+}
+
+.manage-assignments-table td {
+    padding: 16px 10px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.manage-assignments-table tbody tr:nth-child(even) {
+    background: #f5f8fc;
+}
+
+.assignment-actions {
+    white-space: nowrap;
+}
+
+.assignment-action-btn {
+    display: inline-block;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 3px;
+    color: white;
+}
+
+.view-btn {
+    background: #3678bc;
+}
+
+.edit-btn {
+    background: #e5a544;
+}
+
+.delete-btn {
+    background: #d95b65;
+}
+
+.assignment-action-btn:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 700px) {
+    
+
+    .assignment-form-row {
+        flex-direction: column;
+    }
+}
+
+/* Assignment Submissions Page */
+
+body.submissions-page {
+    background: #f3f7fc;
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.submissions-table-wrapper {
+    overflow-x: auto;
+}
+
+.submissions-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.submissions-table th {
+    background: #245a9c;
+    color: white;
+    padding: 15px 10px;
+}
+
+.submissions-table td {
+    padding: 16px 10px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.submissions-table tbody tr:nth-child(even) {
+    background: #f5f8fc;
+}
+
+.status-submitted {
+    color: #16834a;
+    font-weight: 600;
+}
+
+.status-pending {
+    color: #d97706;
+    font-weight: 600;
+}
+
+
+
+.grade-input {
+    width: 75px;
+    padding: 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.save-grade-btn {
+    background: #3678bc;
+    color: white;
+    border: none;
+    padding: 10px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.save-grade-btn:hover {
+    background: #245a9c;
+}
+
+.save-grade-btn:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+.back-assignments-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #3678bc;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.back-assignments-btn:hover {
+    background: #245a9c;
+}
+
+
+
+/* Attendance Page Fix */
+
+body.attendance-page {
+    background: #f3f7fc !important;
+    background-image: none !important;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+body.attendance-page .attendance-filters {
+    display: flex;
+    gap: 25px;
+}
+
+body.attendance-page .attendance-field {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 10px;
+}
+
+body.attendance-page .attendance-field label {
+    font-weight: 600;
+    color: #334155;
+}
+
+body.attendance-page .attendance-field select,
+body.attendance-page .attendance-field input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: white;
+    color: #334155;
+    font-size: 15px;
+}
+
+
+
+
+
+body.attendance-page .attendance-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+body.attendance-page .attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+body.attendance-page .attendance-table th {
+    background: #245a9c;
+    color: white;
+    padding: 15px;
+}
+
+body.attendance-page .attendance-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+}
+
+body.attendance-page .attendance-table tbody tr:nth-child(even) {
+    background: #f5f8fc;
+}
+
+body.attendance-page .attendance-table input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #3678bc;
+    cursor: pointer;
+}
+
+body.attendance-page .save-attendance-btn {
+    background: #3678bc;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+body.attendance-page .attendance-message {
+    color: #16834a;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 700px) {
+    body.attendance-page .attendance-filters {
+        flex-direction: column;
+    }
+
+    
+
+    
+}
+
+/* Student Assignment Submission */
+
+
+
+
+
+.student-submit-btn {
+    background: #3678bc;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.student-submit-btn:hover {
+    background: #245a9c;
+}
+
+.student-submitted-label {
+    color: #16834a;
+    font-weight: 600;
+}
+
+/* Submission Box */
+
+
+
+
+
+
+
+
+
+
+
+
+
+.submission-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.confirm-submit-btn,
+.cancel-submit-btn {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.confirm-submit-btn {
+    background: #3678bc;
+}
+
+.confirm-submit-btn:hover {
+    background: #245a9c;
+}
+
+.cancel-submit-btn {
+    background: #94a3b8;
+}
+
+.cancel-submit-btn:hover {
+    background: #64748b;
+}
+
+
+/* Assignments Page Background */
+
+body.assignments-page {
+    background-image: url("../images/assignments-bg.png") !important;
+    background-size: 100% 85vh !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    background-color: #eaf3ff !important;
+    min-height: 100vh;
+}
+
+/* Final Assignments Layout Fix */
+
+body.assignments-page {
+    background-size: 100% 100vh !important;
+}
+
+/* Keep the table inside its container */
+
+
+
+
+
+
+
+
+/* Fix Assignments Table Only */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Center Assignments Table */
+
+
+
+
+
+
+
+/* Student Registration Page */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body.register-page .register-message {
+    text-align: center;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+body.register-page .register-login-link {
+    text-align: center;
+    margin-top: 22px;
+    margin-bottom: 0 !important;
+    font-size: 14px;
+}
+
+body.register-page .register-login-link a {
+    color: #2769af;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body.register-page .register-login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Sign Up Link on Login Page */
+
+
+
+
+
+
+
+/* Student My Attendance Page */
+
+body.my-attendance-page {
+    background: linear-gradient(135deg, #edf5ff, #dcecff);
+    min-height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Class Schedule Illustration */
+
+
+
+
+
+
+
+
+
+/* Class Schedule Background */
+
+
+/* Class Schedule Background */
+
+body.schedule-page {
+    background-image: url("../images/schedule-bg.png") !important;
+    background-color: #eaf3ff !important;
+
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+
+    min-height: 100vh;
+}
+
+/* Schedule Content */
+
+
+
+/* Keep the schedule table readable */
+
+
+
+/* Final Class Schedule Design */
+
+body.schedule-page {
+    background-image: url("../images/schedule-bg.png") !important;
+    background-color: #eaf3ff !important;
+    background-size: 100% auto !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    min-height: 100vh;
+}
+
+
+
+
+
+@media (max-width: 700px) {
+    body.schedule-page {
+        background-size: auto 100vh !important;
+        background-position: right top !important;
+    }
+
+    
+}
+
+/* Schedule Title Styling */
+
+
+
+
+
+
+
+
+
+/* Schedule Title - Left Side Center */
+
+
+
+
+
+
+
+
+
+
+
+/* Student & Doctor Dashboard Background */
+
+body.dashboard-page,
+body.doctor-dashboard-page {
+    background-color: #eaf3ff !important;
+    background-image:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(132, 190, 255, 0.45),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 85%,
+            rgba(153, 205, 255, 0.45),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #f7fbff 0%,
+            #e5f2ff 50%,
+            #c9e3ff 100%
+        ) !important;
+
+background-size: auto 100vh !important;
+background-position: left center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    min-height: 100vh;
+}
+
+/* Fix Student Dashboard Title Color */
+
+body.dashboard-page section.dashboard > h1 {
+    color: #163b70 !important;
+    -webkit-text-fill-color: #163b70 !important;
+    text-shadow: none !important;
+}
+
+body.dashboard-page section.dashboard > p {
+    color: #455b75 !important;
+    -webkit-text-fill-color: #455b75 !important;
+    text-shadow: none !important;
+}
+body.transcript-page {
+    background-image: url("../images/transcript-bg.png") !important;
+    background-size: cover !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    min-height: 100vh;
+}
+
+/* Academic Transcript - Side Layout */
+
+
+
+
+
+
+
+body.transcript-page {
+    background-size: cover !important;
+    background-position: center center !important;
+}
+
+
+
+/* Academic Transcript - Side Layout */
+
+
+
+
+
+
+
+body.transcript-page {
+    background-size: cover !important;
+    background-position: center center !important;
+}
+
+
+
+/* Academic Transcript - Side Layout */
+
+
+
+
+
+
+
+
+
+
+
+/* Academic Transcript - Final Layout */
+
+
+
+
+
+
+
+
+
+
+
+/* Shared Student Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 4%;
+    background-color: #152e52;
+    box-sizing: border-box;
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.navbar .nav-links a:hover {
+    color: #a9d5ff;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar .nav-links {
+        justify-content: center;
+    }
+}
+
+/* ===== Login Page ===== */
+
+
+body.login-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 37, 67, 0.25),
+            rgba(15, 37, 67, 0.25)
+        ),
+        url("../images/login-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+.login-page .login-navbar {
+    background: #172f52;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.login-page .login-navbar .logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.login-page .login-navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.login-page .login-main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    box-sizing: border-box;
+}
+
+.login-page .login-card {
+    width: 100%;
+    max-width: 430px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 42px 38px;
+    box-sizing: border-box;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.login-page .login-card h1 {
+    color: #172f52;
+    text-align: center;
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.login-page .login-subtitle {
+    color: #64748b;
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.login-page #login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-page #login-form label {
+    color: #172f52;
+    font-weight: bold;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.login-page #login-form input,
+.login-page #login-form select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: white;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.login-page #login-form input:focus,
+.login-page #login-form select:focus {
+    outline: none;
+    border-color: #3478c0;
+    box-shadow: 0 0 0 3px rgba(52, 120, 192, 0.12);
+}
+
+.login-page .login-button {
+    background: #172f52;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.login-page .login-button:hover {
+    background: #28558b;
+}
+
+.login-page .register-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #475569;
+}
+
+.login-page .register-link a {
+    color: #2563a6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .login-page .login-card {
+        padding: 30px 22px;
+    }
+
+    .login-page .login-navbar .logo {
+        font-size: 20px;
+    }
+}
+
+/* ===== New Register Page ===== */
+
+body.register-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        linear-gradient(
+            rgba(15, 37, 67, 0.35),
+            rgba(15, 37, 67, 0.35)
+        ),
+        url("../images/login-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Navigation */
+
+.register-page .register-navbar {
+    background: #172f52;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.register-page .register-navbar .logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.register-page .register-nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.register-page .register-nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.register-page .register-nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main Section */
+
+.register-page .register-main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+    box-sizing: border-box;
+}
+
+/* Registration Card */
+
+.register-page .register-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 38px 40px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+
+.register-page .register-card h1 {
+    color: #172f52;
+    font-size: 30px;
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+.register-page .register-subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+/* Form */
+
+.register-page #register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-page #register-form label {
+    color: #172f52;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.register-page #register-form input,
+.register-page #register-form select {
+    width: 100%;
+    padding: 13px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: white;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.register-page #register-form input:focus,
+.register-page #register-form select:focus {
+    outline: none;
+    border-color: #3478c0;
+    box-shadow: 0 0 0 3px rgba(52, 120, 192, 0.12);
+}
+
+/* Validation Message */
+
+.register-page .register-message {
+    text-align: center;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+/* Button */
+
+.register-page .register-button {
+    width: 100%;
+    background: #172f52;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-page .register-button:hover {
+    background: #28558b;
+}
+
+/* Login Link */
+
+.register-page .register-login-link {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #475569;
+}
+
+.register-page .register-login-link a {
+    color: #2563a6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .register-page .register-card {
+        padding: 30px 22px;
+    }
+
+    .register-page .register-navbar .logo {
+        font-size: 20px;
+    }
+
+    .register-page .register-nav-links {
+        gap: 12px;
+    }
+}
+
+/* ===== Home Page ===== */
+
+body.home-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+}
+
+/* Navbar */
+
+.home-page .home-navbar {
+    background: #172f52;
+    padding: 20px 5%;
+}
+
+.home-page .home-navbar .logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.home-page .home-navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.home-page .home-navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Hero */
+
+.home-page .home-hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    box-sizing: border-box;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(14, 36, 65, 0.94) 0%,
+            rgba(18, 48, 83, 0.83) 48%,
+            rgba(18, 48, 83, 0.35) 100%
+        ),
+        url("../images/login-bg.png") center / cover no-repeat;
+}
+
+.home-page .home-hero-content {
+    max-width: 680px;
+    color: white;
+}
+
+.home-page .home-welcome {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.home-page .home-hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 0 0 25px;
+    color: white;
+}
+
+.home-page .home-hero h1 span {
+    color: #93c5fd;
+}
+
+.home-page .home-hero p {
+    color: #e2e8f0;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 580px;
+}
+
+.home-page .home-hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.home-page .home-primary-btn,
+.home-page .home-secondary-btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.home-page .home-primary-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.home-page .home-primary-btn:hover {
+    background: #2563eb;
+}
+
+.home-page .home-secondary-btn {
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.home-page .home-secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Services */
+
+.home-page .home-services {
+    padding: 85px 7%;
+}
+
+.home-page .home-section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.home-page .home-section-heading h2 {
+    font-size: 36px;
+    color: #172f52;
+    margin-bottom: 12px;
+}
+
+.home-page .home-section-heading p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+.home-page .home-services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.home-page .home-service-card {
+    background: white;
+    padding: 35px 28px;
+    border-radius: 16px;
+    box-shadow: 0 6px 22px rgba(20, 45, 80, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-page .home-service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(20, 45, 80, 0.13);
+}
+
+.home-page .service-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.home-page .home-service-card h3 {
+    color: #172f52;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.home-page .home-service-card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Call to Action */
+
+.home-page .home-cta {
+    text-align: center;
+    background: #eaf2fc;
+    padding: 75px 20px;
+}
+
+.home-page .home-cta h2 {
+    color: #172f52;
+    font-size: 32px;
+}
+
+.home-page .home-cta p {
+    color: #64748b;
+    font-size: 17px;
+    margin: 18px 0 30px;
+}
+
+/* Footer */
+
+.home-page .home-footer {
+    background: #172f52;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .home-page .home-services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-page .home-hero {
+        padding: 70px 6%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .home-page .home-services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .home-hero {
+        min-height: 500px;
+        padding: 60px 6%;
+    }
+
+    .home-page .home-hero p {
+        font-size: 16px;
+    }
+
+    .home-page .home-services {
+        padding: 60px 6%;
+    }
+
+    .home-page .home-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .home-page .home-navbar .logo {
+        font-size: 20px;
+    }
+}
+
+/* ===== Student Dashboard Redesign ===== */
+
+body.dashboard-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Main Container */
+
+.dashboard-page .student-dashboard {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 70px;
+    box-sizing: border-box;
+}
+
+/* Welcome Section */
+
+.dashboard-page .student-welcome {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    min-height: 270px;
+    padding: 45px 55px;
+    border-radius: 22px;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+    box-sizing: border-box;
+}
+
+.dashboard-page .student-welcome-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.dashboard-page .student-welcome-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.dashboard-page .student-welcome h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    margin: 0 0 15px;
+    line-height: 1.3;
+}
+
+.dashboard-page .student-welcome p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+
+
+
+.dashboard-page .student-welcome-decoration {
+    font-size: 135px;
+    opacity: 0.22;
+    transform: rotate(-15deg);
+    margin-right: 40px;
+}
+
+/* Services Heading */
+
+.dashboard-page .student-dashboard-services {
+    margin-top: 50px;
+}
+
+.dashboard-page .student-dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.dashboard-page .student-dashboard-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.dashboard-page .student-dashboard-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.dashboard-page .student-services-count {
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Cards Grid */
+
+.dashboard-page .student-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.dashboard-page .student-dashboard-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 225px;
+    padding: 28px;
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 17px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(21, 46, 82, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.dashboard-page .student-dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(21, 46, 82, 0.12);
+}
+
+.dashboard-page .student-card-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.dashboard-page .student-icon-blue {
+    background: #e0edff;
+}
+
+.dashboard-page .student-icon-pink {
+    background: #ffe7f1;
+}
+
+.dashboard-page .student-icon-green {
+    background: #e0f7e9;
+}
+
+.dashboard-page .student-icon-purple {
+    background: #eee6ff;
+}
+
+.dashboard-page .student-icon-orange {
+    background: #fff0dd;
+}
+
+.dashboard-page .student-icon-teal {
+    background: #dcf7f5;
+}
+
+.dashboard-page .student-icon-yellow {
+    background: #fff6d8;
+}
+
+.dashboard-page .student-dashboard-card h3 {
+    color: #172f52;
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.dashboard-page .student-dashboard-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 22px;
+}
+
+.dashboard-page .student-card-arrow {
+    color: #2b6cb0;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+/* Quick Access */
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive */
+
+@media (max-width: 950px) {
+
+    .dashboard-page .student-dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-page .student-welcome-decoration {
+        font-size: 90px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .dashboard-page .student-dashboard {
+        padding: 25px 5% 45px;
+    }
+
+    .dashboard-page .student-welcome {
+        padding: 35px 25px;
+    }
+
+    .dashboard-page .student-welcome-decoration {
+        display: none;
+    }
+
+    .dashboard-page .student-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-page .student-dashboard-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    
+}
+
+/* ===== Doctor Dashboard ===== */
+
+body.doctor-dashboard-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Navbar */
+
+.doctor-dashboard-page .doctor-dashboard-navbar {
+    background: #172f52;
+    padding: 18px 5%;
+}
+
+.doctor-dashboard-page .doctor-dashboard-navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.doctor-dashboard-page .doctor-dashboard-navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.doctor-dashboard-page .doctor-dashboard-navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main */
+
+.doctor-dashboard-page .doctor-dashboard-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Welcome */
+
+.doctor-dashboard-page .doctor-welcome {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 270px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+    box-sizing: border-box;
+}
+
+.doctor-dashboard-page .doctor-welcome-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.doctor-dashboard-page .doctor-welcome-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.doctor-dashboard-page .doctor-welcome h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.doctor-dashboard-page .doctor-welcome p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.doctor-dashboard-page .doctor-welcome-decoration {
+    font-size: 120px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Services Heading */
+
+.doctor-dashboard-page .doctor-services {
+    margin-top: 50px;
+}
+
+.doctor-dashboard-page .doctor-services-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.doctor-dashboard-page .doctor-services-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.doctor-dashboard-page .doctor-services-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.doctor-dashboard-page .doctor-services-count {
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Service Cards */
+
+.doctor-dashboard-page .doctor-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.doctor-dashboard-page .doctor-service-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 250px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 17px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(21, 46, 82, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.doctor-dashboard-page .doctor-service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(21, 46, 82, 0.12);
+}
+
+.doctor-dashboard-page .doctor-card-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+.doctor-dashboard-page .doctor-icon-blue {
+    background: #e0edff;
+}
+
+.doctor-dashboard-page .doctor-icon-purple {
+    background: #eee6ff;
+}
+
+.doctor-dashboard-page .doctor-icon-green {
+    background: #e0f7e9;
+}
+
+.doctor-dashboard-page .doctor-service-card h3 {
+    color: #172f52;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.doctor-dashboard-page .doctor-service-card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 22px;
+}
+
+.doctor-dashboard-page .doctor-card-arrow {
+    color: #2b6cb0;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+
+    .doctor-dashboard-page .doctor-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .doctor-dashboard-page .doctor-welcome-decoration {
+        font-size: 85px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .doctor-dashboard-page .doctor-dashboard-main {
+        padding: 25px 5% 45px;
+    }
+
+    .doctor-dashboard-page .doctor-welcome {
+        padding: 35px 25px;
+    }
+
+    .doctor-dashboard-page .doctor-welcome-decoration {
+        display: none;
+    }
+
+    .doctor-dashboard-page .doctor-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-dashboard-page .doctor-services-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ===== Doctor My Courses Redesign ===== */
+
+body.doctor-courses-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Navbar */
+
+.doctor-courses-page .navbar {
+    background: #172f52;
+    padding: 18px 5%;
+}
+
+.doctor-courses-page .navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.doctor-courses-page .navbar .nav-links a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.doctor-courses-page .navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main Container */
+
+.doctor-courses-page .doctor-courses-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.doctor-courses-page .doctor-courses-hero {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.doctor-courses-page .doctor-courses-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.doctor-courses-page .doctor-courses-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.doctor-courses-page .doctor-courses-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.doctor-courses-page .doctor-courses-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.doctor-courses-page .doctor-courses-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Section Heading */
+
+.doctor-courses-page .doctor-courses-content {
+    margin-top: 45px;
+}
+
+.doctor-courses-page .doctor-courses-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.doctor-courses-page .doctor-courses-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.doctor-courses-page .doctor-courses-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.doctor-courses-page .doctor-courses-count {
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Table Card */
+
+.doctor-courses-page .doctor-courses-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.doctor-courses-page .doctor-courses-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Table */
+
+.doctor-courses-page .doctor-courses-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background: white;
+    text-align: left;
+}
+
+.doctor-courses-page .doctor-courses-table thead {
+    background: #edf3fb;
+}
+.doctor-courses-page .doctor-courses-table th {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 21px 20px;
+    text-align: left;
+    border-bottom: 1px solid #dce6f2;
+    white-space: nowrap;
+}
+.doctor-courses-page .doctor-courses-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 24px 20px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f7;
+    vertical-align: middle;
+}
+
+.doctor-courses-page .doctor-courses-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.doctor-courses-page .doctor-courses-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+/* Course Code */
+
+.doctor-courses-page .doctor-course-code {
+    display: inline-block;
+    background: #eaf2ff;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* Course Name */
+
+.doctor-courses-page .doctor-course-name {
+    color: #172f52 !important;
+    font-weight: bold;
+}
+
+/* Student Count */
+
+.doctor-courses-page .doctor-students-count {
+    display: inline-block;
+    background: #e7f7ed;
+    color: #24764a;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+/* View Students Button */
+
+.doctor-courses-page .view-students-btn {
+    display: inline-block;
+    background: #234f83;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.doctor-courses-page .view-students-btn:hover {
+    background: #16375e;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .doctor-courses-page .doctor-courses-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .doctor-courses-page .doctor-courses-main {
+        padding: 25px 5% 45px;
+    }
+
+    .doctor-courses-page .doctor-courses-hero {
+        padding: 35px 25px;
+    }
+
+    .doctor-courses-page .doctor-courses-hero-icon {
+        display: none;
+    }
+
+    .doctor-courses-page .doctor-courses-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .doctor-courses-page .doctor-courses-table th,
+    .doctor-courses-page .doctor-courses-table td {
+        padding: 17px 15px;
+    }
+}
+
+/* ===== Doctor Students Redesign ===== */
+
+body.doctor-students-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Navbar */
+
+.doctor-students-page .navbar {
+    background: #172f52;
+    padding: 18px 5%;
+}
+
+.doctor-students-page .navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.doctor-students-page .navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.doctor-students-page .navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main */
+
+.doctor-students-page .doctor-students-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero */
+
+.doctor-students-page .doctor-students-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.doctor-students-page .doctor-students-hero-content {
+    max-width: 720px;
+}
+
+.doctor-students-page .doctor-students-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.doctor-students-page .doctor-students-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    margin: 0 0 15px;
+    line-height: 1.3;
+}
+
+.doctor-students-page .doctor-students-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.doctor-students-page .doctor-students-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Section Headings */
+
+.doctor-students-page .doctor-students-content {
+    margin-top: 45px;
+}
+
+.doctor-students-page .doctor-students-list-section {
+    margin-top: 45px;
+}
+
+.doctor-students-page .doctor-students-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.doctor-students-page .doctor-students-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.doctor-students-page .doctor-students-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.doctor-students-page .doctor-students-semester,
+.doctor-students-page .doctor-students-list-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Course Information Card */
+
+.doctor-students-page .doctor-course-info-card {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+.doctor-students-page .doctor-course-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+}
+
+.doctor-students-page .doctor-info-label {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.doctor-students-page .doctor-course-info-item strong {
+    color: #172f52;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+/* Table Card */
+
+.doctor-students-page .doctor-students-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.doctor-students-page .doctor-students-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.doctor-students-page .doctor-students-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+}
+
+/* Table Header */
+
+.doctor-students-page .doctor-students-table thead {
+    background: #edf3fb;
+}
+
+.doctor-students-page .doctor-students-table th {
+    background: #edf3fb;
+    color: #27476d;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 21px 25px;
+    text-align: left;
+    border-bottom: 1px solid #dce6f2;
+}
+
+/* Table Rows */
+
+.doctor-students-page .doctor-students-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 23px 25px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f7;
+}
+
+.doctor-students-page .doctor-students-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.doctor-students-page .doctor-students-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+/* Student ID */
+
+.doctor-students-page .doctor-student-id {
+    display: inline-block;
+    background: #eaf2ff;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* Empty State */
+
+.doctor-students-page .doctor-students-empty {
+    text-align: center !important;
+    color: #64748b;
+    padding: 35px !important;
+}
+
+/* Back Button */
+
+.doctor-students-page .back-courses-btn {
+    display: inline-block;
+    margin-top: 28px;
+    background: #234f83;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.doctor-students-page .back-courses-btn:hover {
+    background: #16375e;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+
+    .doctor-students-page .doctor-course-info-card {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .doctor-students-page .doctor-students-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .doctor-students-page .doctor-students-main {
+        padding: 25px 5% 45px;
+    }
+
+    .doctor-students-page .doctor-students-hero {
+        padding: 35px 25px;
+    }
+
+    .doctor-students-page .doctor-students-hero-icon {
+        display: none;
+    }
+
+    .doctor-students-page .doctor-course-info-card {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    .doctor-students-page .doctor-students-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .doctor-students-page .doctor-students-table th,
+    .doctor-students-page .doctor-students-table td {
+        padding: 17px 15px;
+    }
+}
+
+/* ===== Manage Assignments Redesign ===== */
+
+body.manage-assignments-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Navbar */
+
+.manage-assignments-page .navbar {
+    background: #172f52;
+    padding: 18px 5%;
+}
+
+.manage-assignments-page .navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.manage-assignments-page .navbar .nav-links a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.manage-assignments-page .navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main */
+
+.manage-assignments-page .manage-assignments-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero */
+
+.manage-assignments-page .manage-assignments-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.manage-assignments-page .manage-assignments-hero-content {
+    max-width: 720px;
+}
+
+.manage-assignments-page .manage-assignments-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.manage-assignments-page .manage-assignments-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.manage-assignments-page .manage-assignments-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.manage-assignments-page .manage-assignments-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Sections */
+
+.manage-assignments-page .manage-assignments-content,
+.manage-assignments-page .manage-assignments-list-section {
+    margin-top: 45px;
+}
+
+.manage-assignments-page .manage-assignments-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.manage-assignments-page .manage-assignments-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.manage-assignments-page .manage-assignments-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.manage-assignments-page .manage-assignments-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Form Card */
+
+.manage-assignments-page .manage-assignment-form-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+/* Form Layout */
+
+.manage-assignments-page .assignment-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.manage-assignments-page .assignment-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.manage-assignments-page .assignment-form-group label {
+    color: #27476d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Inputs */
+
+.manage-assignments-page .assignment-form-group input,
+.manage-assignments-page .assignment-form-group select,
+.manage-assignments-page .assignment-form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+    background: #fbfcff;
+    color: #172f52;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.manage-assignments-page .assignment-form-group textarea {
+    resize: vertical;
+    min-height: 115px;
+}
+
+.manage-assignments-page .assignment-form-group input:focus,
+.manage-assignments-page .assignment-form-group select:focus,
+.manage-assignments-page .assignment-form-group textarea:focus {
+    border-color: #3979b7;
+    box-shadow: 0 0 0 3px rgba(57, 121, 183, 0.12);
+}
+
+/* Form Buttons */
+
+.manage-assignments-page .assignment-form-buttons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.manage-assignments-page .create-assignment-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.manage-assignments-page .create-assignment-btn:hover {
+    background: #16375e;
+}
+
+.manage-assignments-page .cancel-assignment-btn {
+    background: #e9eef5;
+    color: #34465e;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.manage-assignments-page .cancel-assignment-btn:hover {
+    background: #dbe4ef;
+}
+
+.manage-assignments-page .cancel-assignment-btn[hidden] {
+    display: none;
+}
+
+/* Feedback Message */
+
+.manage-assignments-page .assignment-message {
+    color: #24764a;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 16px 0 0;
+}
+
+.manage-assignments-page .assignment-message:empty {
+    display: none;
+}
+
+/* Table Card */
+
+.manage-assignments-page .manage-assignments-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.manage-assignments-page .manage-assignments-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.manage-assignments-page .manage-assignments-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+}
+
+/* Table Header */
+
+.manage-assignments-page .manage-assignments-table th {
+    background: #234f83;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+    padding: 20px;
+    border-bottom: 1px solid #dce6f2;
+    white-space: nowrap;
+}
+
+/* Table Rows */
+
+.manage-assignments-page .manage-assignments-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 22px 20px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f7;
+    vertical-align: middle;
+}
+
+.manage-assignments-page .manage-assignments-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.manage-assignments-page .manage-assignments-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+.manage-assignments-page .manage-assignments-table td strong {
+    color: #172f52;
+}
+
+/* Marks Badge */
+
+.manage-assignments-page .assignment-marks-badge {
+    display: inline-block;
+    background: #e7f7ed;
+    color: #24764a;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Action Buttons */
+
+.manage-assignments-page .assignment-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.manage-assignments-page .assignment-action-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 13px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.manage-assignments-page .assignment-action-btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.manage-assignments-page .view-btn {
+    background: #e6effc;
+    color: #24568b;
+}
+
+.manage-assignments-page .edit-btn {
+    background: #fff1d6;
+    color: #95620d;
+}
+
+.manage-assignments-page .delete-btn {
+    background: #fee5e5;
+    color: #ad3434;
+}
+
+.manage-assignments-page .manage-assignments-empty {
+    text-align: center !important;
+    color: #64748b;
+    padding: 35px !important;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .manage-assignments-page .manage-assignments-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .manage-assignments-page .manage-assignments-main {
+        padding: 25px 5% 45px;
+    }
+
+    .manage-assignments-page .manage-assignments-hero {
+        padding: 35px 25px;
+    }
+
+    .manage-assignments-page .manage-assignments-hero-icon {
+        display: none;
+    }
+
+    .manage-assignments-page .manage-assignments-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .manage-assignments-page .manage-assignment-form-card {
+        padding: 22px;
+    }
+
+    .manage-assignments-page .assignment-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .manage-assignments-page .manage-assignments-table th,
+    .manage-assignments-page .manage-assignments-table td {
+        padding: 16px;
+    }
+}
+
+/* ===== Assignment Submissions Redesign ===== */
+
+body.submissions-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Navbar */
+
+.submissions-page .navbar {
+    background: #172f52;
+    padding: 18px 5%;
+}
+
+.submissions-page .navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.submissions-page .navbar .nav-links a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.submissions-page .navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main */
+
+.submissions-page .submissions-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero */
+
+.submissions-page .submissions-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.submissions-page .submissions-hero-content {
+    max-width: 720px;
+}
+
+.submissions-page .submissions-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.submissions-page .submissions-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.submissions-page .submissions-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.submissions-page .submissions-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Sections */
+
+.submissions-page .submissions-content,
+.submissions-page .submissions-list-section {
+    margin-top: 45px;
+}
+
+.submissions-page .submissions-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.submissions-page .submissions-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.submissions-page .submissions-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.submissions-page .submissions-info-badge,
+.submissions-page .submissions-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Assignment Details */
+
+.submissions-page .submission-details-card {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+.submissions-page .submission-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+}
+
+.submissions-page .submission-detail-label {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.submissions-page .submission-detail-item strong {
+    color: #172f52;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+/* Table */
+
+.submissions-page .submissions-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.submissions-page .submissions-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.submissions-page .submissions-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+}
+
+.submissions-page .submissions-table th {
+    background: #234f83;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 20px 18px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.submissions-page .submissions-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 20px 18px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f7;
+    vertical-align: middle;
+}
+
+.submissions-page .submissions-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.submissions-page .submissions-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+/* Status Badges */
+
+.submissions-page .status-submitted {
+    display: inline-block;
+    background: #e4f7eb;
+    color: #24764a;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.submissions-page .status-pending {
+    display: inline-block;
+    background: #fff0e4;
+    color: #a65a20;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Demo File */
+
+.submissions-page .submission-demo-file {
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Grade Input */
+
+.submissions-page .grade-input {
+    width: 85px;
+    padding: 10px 12px;
+    border: 1px solid #dce5f0;
+    border-radius: 9px;
+    background: #fbfcff;
+    color: #172f52;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.submissions-page .grade-input:focus {
+    outline: none;
+    border-color: #3979b7;
+    box-shadow: 0 0 0 3px rgba(57, 121, 183, 0.12);
+}
+
+.submissions-page .grade-input:disabled {
+    background: #f0f2f5;
+    cursor: not-allowed;
+}
+
+/* Save Grade Button */
+
+.submissions-page .save-grade-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 15px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.submissions-page .save-grade-btn:hover:not(:disabled) {
+    background: #16375e;
+}
+
+.submissions-page .save-grade-btn:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+/* Messages */
+
+.submissions-page .submissions-message {
+    color: #24764a;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.submissions-page .submissions-message:empty {
+    display: none;
+}
+
+.submissions-page .submissions-empty {
+    text-align: center !important;
+    padding: 35px !important;
+    color: #64748b;
+}
+
+/* Back Button */
+
+.submissions-page .back-assignments-btn {
+    display: inline-block;
+    margin-top: 28px;
+    background: #234f83;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.submissions-page .back-assignments-btn:hover {
+    background: #16375e;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+
+    .submissions-page .submission-details-card {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .submissions-page .submissions-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .submissions-page .submissions-main {
+        padding: 25px 5% 45px;
+    }
+
+    .submissions-page .submissions-hero {
+        padding: 35px 25px;
+    }
+
+    .submissions-page .submissions-hero-icon {
+        display: none;
+    }
+
+    .submissions-page .submission-details-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .submissions-page .submissions-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .submissions-page .submissions-table th,
+    .submissions-page .submissions-table td {
+        padding: 16px;
+    }
+}
+
+/* ===== Doctor Attendance Redesign ===== */
+
+body.attendance-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Navbar */
+
+.attendance-page .navbar {
+    background: #172f52;
+    padding: 18px 5%;
+}
+
+.attendance-page .navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.attendance-page .navbar .nav-links a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.attendance-page .navbar .nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* Main */
+
+.attendance-page .attendance-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero */
+
+.attendance-page .attendance-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.attendance-page .attendance-hero-content {
+    max-width: 720px;
+}
+
+.attendance-page .attendance-hero-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.attendance-page .attendance-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.attendance-page .attendance-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.attendance-page .attendance-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Sections */
+
+.attendance-page .attendance-content,
+.attendance-page .attendance-list-section {
+    margin-top: 45px;
+}
+
+.attendance-page .attendance-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.attendance-page .attendance-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.attendance-page .attendance-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.attendance-page .attendance-course-badge {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Class Information Card */
+
+.attendance-page .attendance-form-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+.attendance-page .attendance-filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.attendance-page .attendance-field {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.attendance-page .attendance-field label {
+    color: #27476d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.attendance-page .attendance-field select,
+.attendance-page .attendance-field input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+    background: #fbfcff;
+    color: #172f52;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.attendance-page .attendance-field select:focus,
+.attendance-page .attendance-field input:focus {
+    border-color: #3979b7;
+    box-shadow: 0 0 0 3px rgba(57, 121, 183, 0.12);
+}
+
+/* Attendance Table Card */
+
+.attendance-page .attendance-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+.attendance-page .attendance-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.attendance-page .attendance-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+}
+
+.attendance-page .attendance-table th {
+    background: #234f83;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 20px;
+    text-align: left;
+}
+
+.attendance-page .attendance-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 20px;
+    border-bottom: 1px solid #edf1f7;
+    text-align: left;
+}
+
+.attendance-page .attendance-table th:nth-child(3),
+.attendance-page .attendance-table th:nth-child(4),
+.attendance-page .attendance-table td:nth-child(3),
+.attendance-page .attendance-table td:nth-child(4) {
+    text-align: center;
+}
+
+.attendance-page .attendance-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.attendance-page .attendance-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+.attendance-page .attendance-table input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #234f83;
+}
+
+/* Empty State */
+
+.attendance-page .attendance-empty {
+    text-align: center !important;
+    color: #64748b;
+    padding: 35px !important;
+}
+
+/* Footer */
+
+.attendance-page .attendance-table-footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 25px 30px;
+    border-top: 1px solid #edf1f7;
+}
+
+.attendance-page .save-attendance-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.attendance-page .save-attendance-btn:hover {
+    background: #16375e;
+}
+
+.attendance-page .attendance-message {
+    color: #24764a;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .attendance-page .attendance-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .attendance-page .attendance-main {
+        padding: 25px 5% 45px;
+    }
+
+    .attendance-page .attendance-hero {
+        padding: 35px 25px;
+    }
+
+    .attendance-page .attendance-hero-icon {
+        display: none;
+    }
+
+    .attendance-page .attendance-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .attendance-page .attendance-form-card {
+        padding: 22px;
+    }
+
+    .attendance-page .attendance-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-page .attendance-table th,
+    .attendance-page .attendance-table td {
+        padding: 16px;
+    }
+
+    .attendance-page .attendance-table-footer {
+        padding: 20px;
+    }
+}
+
+/* =====================================
+   STUDENT MY COURSES - NEW DESIGN
+===================================== */
+
+body.courses-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Main Container */
+
+.courses-page .student-courses-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.courses-page .student-courses-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.courses-page .student-courses-hero-content {
+    max-width: 720px;
+}
+
+.courses-page .student-courses-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.courses-page .student-courses-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.courses-page .student-courses-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.courses-page .student-courses-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Registered Courses Section */
+
+.courses-page .student-courses-content {
+    margin-top: 45px;
+}
+
+.courses-page .student-courses-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.courses-page .student-courses-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.courses-page .student-courses-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Course Count */
+
+.courses-page .student-courses-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Table Card */
+
+.courses-page .student-courses-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.courses-page .student-courses-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.courses-page .student-courses-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+}
+
+/* Table Header */
+
+.courses-page .student-courses-table th {
+    background: #234f83;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+    padding: 20px 24px;
+    white-space: nowrap;
+}
+
+/* Table Rows */
+
+.courses-page .student-courses-table td {
+    color: #475569;
+    font-size: 14px;
+    text-align: left;
+    padding: 22px 24px;
+    border-bottom: 1px solid #edf1f7;
+    vertical-align: middle;
+}
+
+.courses-page .student-courses-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.courses-page .student-courses-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+/* Course Code */
+
+.courses-page .student-course-code {
+    display: inline-block;
+    background: #e7effb;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 9px 13px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+/* Course Name */
+
+.courses-page .student-courses-table td.student-course-name {
+    color: #172f52;
+    font-weight: bold;
+}
+
+/* Credit Hours */
+
+.courses-page .student-course-credits {
+    display: inline-block;
+    background: #e7f7ed;
+    color: #24764a;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .courses-page .student-courses-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .courses-page .student-courses-main {
+        padding: 25px 5% 45px;
+    }
+
+    .courses-page .student-courses-hero {
+        padding: 35px 25px;
+    }
+
+    .courses-page .student-courses-hero-icon {
+        display: none;
+    }
+
+    .courses-page .student-courses-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .courses-page .student-courses-table th,
+    .courses-page .student-courses-table td {
+        padding: 16px;
+    }
+
+}
+
+/* =====================================
+   STUDENT CLASS SCHEDULE - NEW DESIGN
+===================================== */
+
+body.schedule-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Main Container */
+
+.schedule-page .student-schedule-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.schedule-page .student-schedule-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.schedule-page .student-schedule-hero-content {
+    max-width: 720px;
+}
+
+.schedule-page .student-schedule-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.schedule-page .student-schedule-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.schedule-page .student-schedule-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.schedule-page .student-schedule-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Schedule Section */
+
+.schedule-page .student-schedule-content {
+    margin-top: 45px;
+}
+
+.schedule-page .student-schedule-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.schedule-page .student-schedule-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.schedule-page .student-schedule-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.schedule-page .student-schedule-badge {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Table Card */
+
+.schedule-page .student-schedule-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.schedule-page .student-schedule-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.schedule-page .student-schedule-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    background: white;
+    table-layout: fixed;
+}
+
+.schedule-page .student-schedule-table th,
+.schedule-page .student-schedule-table td {
+    box-sizing: border-box;
+}
+
+/* Table Header */
+
+.schedule-page .student-schedule-table thead th {
+    background: #234f83;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 20px 12px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.schedule-page .student-schedule-table thead th:first-child {
+    width: 125px;
+}
+
+/* Table Rows */
+
+.schedule-page .student-schedule-table tbody th,
+.schedule-page .student-schedule-table tbody td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #edf1f7;
+    border-right: 1px solid #edf1f7;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.schedule-page .student-schedule-table tbody tr:last-child th,
+.schedule-page .student-schedule-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.schedule-page .student-schedule-table tbody td:last-child {
+    border-right: none;
+}
+
+/* Time Column */
+
+.schedule-page .student-schedule-table tbody th.student-schedule-time {
+    background: #f2f6fc;
+    color: #234f83;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Empty Cells */
+
+.schedule-page .student-schedule-table td.student-schedule-empty {
+    color: #cbd5e1;
+    font-size: 18px;
+    background: #fcfdff;
+}
+
+/* Course Cards */
+
+.schedule-page .student-class-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    min-height: 115px;
+    padding: 17px 13px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.schedule-page .student-class-card strong {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.schedule-page .student-class-card span {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.schedule-page .student-class-room {
+    font-weight: bold;
+}
+
+/* Web Programming */
+
+.schedule-page .student-class-card.web-class {
+    background: #e7f0ff;
+    border-left: 4px solid #3979b7;
+    color: #234f83;
+}
+
+/* Data Structures */
+
+.schedule-page .student-class-card.data-class {
+    background: #e7f7ed;
+    border-left: 4px solid #34a16b;
+    color: #216544;
+}
+
+/* Operating Systems */
+
+.schedule-page .student-class-card.os-class {
+    background: #fff1e2;
+    border-left: 4px solid #e7a24b;
+    color: #8c5618;
+}
+
+/* Note */
+
+.schedule-page .student-schedule-note {
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .schedule-page .student-schedule-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .schedule-page .student-schedule-main {
+        padding: 25px 5% 45px;
+    }
+
+    .schedule-page .student-schedule-hero {
+        padding: 35px 25px;
+    }
+
+    .schedule-page .student-schedule-hero-icon {
+        display: none;
+    }
+
+    .schedule-page .student-schedule-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .schedule-page .student-schedule-table thead th {
+        padding: 16px 10px;
+    }
+}
+
+/* =====================================
+   STUDENT ASSIGNMENTS - NEW DESIGN
+===================================== */
+
+body.assignments-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+}
+
+/* Main Container */
+
+.assignments-page .student-assignments-main {
+    max-width: 1350px;
+    margin: auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.assignments-page .student-assignments-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.assignments-page .student-assignments-hero-content {
+    max-width: 720px;
+}
+
+.assignments-page .student-assignments-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.assignments-page .student-assignments-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.assignments-page .student-assignments-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.assignments-page .student-assignments-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Section Heading */
+
+.assignments-page .student-assignments-content,
+.assignments-page .student-submission-section {
+    margin-top: 45px;
+}
+
+.assignments-page .student-assignments-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.assignments-page .student-assignments-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.assignments-page .student-assignments-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Task Count */
+
+.assignments-page .student-assignments-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Table Card */
+
+.assignments-page .student-assignments-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.assignments-page .student-assignments-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.assignments-page .student-assignments-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+}
+
+/* Table Header */
+
+.assignments-page .student-assignments-table th {
+    background: #234f83;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+    padding: 20px 22px;
+    white-space: nowrap;
+}
+
+/* Table Rows */
+
+.assignments-page .student-assignments-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 22px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f7;
+    vertical-align: middle;
+}
+
+.assignments-page .student-assignments-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.assignments-page .student-assignments-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+.assignments-page .student-assignments-table td.student-task-name {
+    color: #172f52;
+    font-weight: bold;
+}
+
+/* Task Type */
+
+.assignments-page .student-task-type {
+    display: inline-block;
+    background: #e7effb;
+    color: #28558b;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.assignments-page .student-task-type.quiz-type {
+    background: #f1eaff;
+    color: #7544a8;
+}
+
+.assignments-page .student-task-type.exam-type {
+    background: #fff1e2;
+    color: #995b1a;
+}
+
+/* Status */
+
+.assignments-page .student-task-status {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.assignments-page .student-task-status.status-pending {
+    background: #fff0e4;
+    color: #a65a20;
+}
+
+.assignments-page .student-task-status.status-upcoming {
+    background: #e6effc;
+    color: #24568b;
+}
+
+.assignments-page .student-task-status.status-completed {
+    background: #e4f7eb;
+    color: #24764a;
+}
+
+/* Buttons */
+
+.assignments-page .student-submit-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.assignments-page .student-submit-btn:hover {
+    background: #16375e;
+}
+
+.assignments-page .student-submitted-label {
+    display: inline-block;
+    background: #e4f7eb;
+    color: #24764a;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.assignments-page .student-task-no-action {
+    color: #94a3b8;
+}
+
+/* Submission Form */
+
+.assignments-page .student-submission-section[hidden] {
+    display: none;
+}
+
+.assignments-page .student-submission-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+.assignments-page .student-selected-assignment {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px 20px;
+    background: #f1f6fd;
+    border-radius: 12px;
+    margin-bottom: 28px;
+}
+
+.assignments-page .student-selected-assignment span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.assignments-page .student-selected-assignment strong {
+    color: #172f52;
+    font-size: 17px;
+}
+
+.assignments-page .student-upload-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.assignments-page .student-upload-group label {
+    color: #27476d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.assignments-page .student-upload-group input[type="file"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px dashed #b5c9e2;
+    border-radius: 10px;
+    background: #fbfcff;
+    color: #475569;
+    box-sizing: border-box;
+}
+
+.assignments-page .submission-file-note {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0 0 25px;
+}
+
+/* Submission Buttons */
+
+.assignments-page .submission-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.assignments-page .confirm-submit-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.assignments-page .confirm-submit-btn:hover {
+    background: #16375e;
+}
+
+.assignments-page .cancel-submit-btn {
+    background: #e9eef5;
+    color: #34465e;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.assignments-page .cancel-submit-btn:hover {
+    background: #dbe4ef;
+}
+
+/* Feedback */
+
+.assignments-page .student-submission-message {
+    color: #ad3434;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.assignments-page .student-submission-message:empty {
+    display: none;
+}
+
+.assignments-page .student-assignments-feedback {
+    color: #24764a;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.assignments-page .student-assignments-feedback:empty {
+    display: none;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .assignments-page .student-assignments-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .assignments-page .student-assignments-main {
+        padding: 25px 5% 45px;
+    }
+
+    .assignments-page .student-assignments-hero {
+        padding: 35px 25px;
+    }
+
+    .assignments-page .student-assignments-hero-icon {
+        display: none;
+    }
+
+    .assignments-page .student-assignments-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .assignments-page .student-submission-card {
+        padding: 22px;
+    }
+
+    .assignments-page .student-assignments-table th,
+    .assignments-page .student-assignments-table td {
+        padding: 16px;
+    }
+}
+
+/* ===== Fix Student Assignments Layout ===== */
+
+/* Remove old background and positioning */
+body.assignments-page {
+    background: #f4f7fc !important;
+    background-image: none !important;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Keep page content inside the screen */
+.assignments-page .student-assignments-main {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+    position: relative;
+    left: auto;
+    right: auto;
+    transform: none;
+}
+
+/* Fix table section alignment */
+.assignments-page .student-assignments-content {
+    width: 100%;
+    max-width: 100%;
+    margin: 45px 0 0;
+    padding: 0;
+    box-sizing: border-box;
+    position: static;
+    transform: none;
+}
+
+/* Keep table card within container */
+.assignments-page .student-assignments-table-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Horizontal scrolling only inside table */
+.assignments-page .student-assignments-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+
+
+/* Fix Student Assignments Table */
+
+.assignments-page .student-assignments-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    direction: ltr;
+    box-sizing: border-box;
+}
+
+.assignments-page .student-assignments-table {
+    display: table;
+    width: 100%;
+    min-width: 900px;
+    margin: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    position: static !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    float: none !important;
+    table-layout: auto;
+    direction: ltr;
+}
+
+.assignments-page .student-assignments-table th,
+.assignments-page .student-assignments-table td {
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.assignments-page .student-assignments-table th:first-child,
+.assignments-page .student-assignments-table td:first-child {
+    min-width: 190px;
+    padding-left: 22px;
+}
+
+/* =====================================
+   STUDENT GPA CALCULATOR - NEW DESIGN
+===================================== */
+
+body.gpa-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    background-image: none;
+}
+
+/* Main Container */
+
+.gpa-page .student-gpa-main {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.gpa-page .student-gpa-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.gpa-page .student-gpa-hero-content {
+    max-width: 720px;
+    text-align: left;
+}
+
+.gpa-page .student-gpa-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.gpa-page .student-gpa-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    margin: 0 0 15px;
+    text-align: left;
+}
+
+.gpa-page .student-gpa-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    text-align: left;
+}
+
+.gpa-page .student-gpa-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Section Heading */
+
+.gpa-page .student-gpa-content {
+    margin-top: 45px;
+}
+
+.gpa-page .student-gpa-heading {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.gpa-page .student-gpa-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.gpa-page .student-gpa-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Cards */
+
+.gpa-page .student-gpa-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    box-sizing: border-box;
+}
+
+.gpa-page .student-gpa-card-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-bottom: 30px;
+}
+
+.gpa-page .student-gpa-step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    background: #e7effb;
+    color: #28558b;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 12px;
+}
+
+.gpa-page .student-gpa-card-heading h3 {
+    color: #172f52;
+    font-size: 21px;
+    margin: 0 0 8px;
+}
+
+.gpa-page .student-gpa-card-heading p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Academic Record Inputs */
+
+.gpa-page .student-gpa-input-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.gpa-page .student-gpa-field {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.gpa-page .student-gpa-field label {
+    color: #27476d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.gpa-page .student-gpa-field input {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid #d5e0ed;
+    border-radius: 10px;
+    background: #fbfcff;
+    color: #172f52;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.gpa-page .student-gpa-field input:focus {
+    outline: none;
+    border-color: #3979b7;
+    box-shadow: 0 0 0 3px rgba(57, 121, 183, 0.12);
+}
+
+/* GPA Table */
+
+.gpa-page .student-gpa-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e7edf5;
+    border-radius: 12px;
+    box-sizing: border-box;
+    direction: ltr;
+}
+
+.gpa-page .student-gpa-table {
+    width: 100%;
+    min-width: 650px;
+    margin: 0;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+    direction: ltr;
+}
+
+.gpa-page .student-gpa-table th {
+    background: #234f83;
+    color: white;
+    padding: 18px;
+    font-size: 13px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.gpa-page .student-gpa-table td {
+    padding: 16px;
+    border-bottom: 1px solid #edf1f7;
+    text-align: left;
+}
+
+.gpa-page .student-gpa-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.gpa-page .student-gpa-table input,
+.gpa-page .student-gpa-table select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5e0ed;
+    border-radius: 8px;
+    background: #fbfcff;
+    color: #172f52;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.gpa-page .student-gpa-table input:focus,
+.gpa-page .student-gpa-table select:focus {
+    outline: none;
+    border-color: #3979b7;
+}
+
+/* Remove Button */
+
+.gpa-page .remove-course {
+    background: #fff0f0;
+    color: #b63b3b;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gpa-page .remove-course:hover {
+    background: #ffe1e1;
+}
+
+/* Add Course Button */
+
+.gpa-page .add-course-btn {
+    display: inline-block;
+    background: #e7effb;
+    color: #28558b;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 20px;
+    margin-top: 22px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gpa-page .add-course-btn:hover {
+    background: #d6e6fa;
+}
+
+/* Calculate Button */
+
+.gpa-page .calculate-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gpa-page .calculate-btn:hover {
+    background: #16375e;
+}
+
+/* Result */
+
+.gpa-page .gpa-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 35px 20px;
+    border-radius: 15px;
+    background: #edf4fd;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.gpa-page .student-gpa-result-label {
+    color: #28558b;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.gpa-page .student-gpa-result-number {
+    color: #172f52;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.gpa-page .student-gpa-result-number small {
+    color: #64748b;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.gpa-page .gpa-result p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .gpa-page .student-gpa-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gpa-page .student-gpa-main {
+        padding: 25px 5% 45px;
+    }
+
+    .gpa-page .student-gpa-hero {
+        padding: 35px 25px;
+    }
+
+    .gpa-page .student-gpa-hero-icon {
+        display: none;
+    }
+
+    .gpa-page .student-gpa-card {
+        padding: 22px;
+    }
+
+    .gpa-page .student-gpa-input-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gpa-page .student-gpa-result-number {
+        font-size: 40px;
+    }
+}
+
+/* =====================================
+   STUDENT ACADEMIC TRANSCRIPT
+===================================== */
+
+body.transcript-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    background-image: none;
+}
+
+/* Main Container */
+
+.transcript-page .student-transcript-main {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.transcript-page .student-transcript-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.transcript-page .student-transcript-hero-content {
+    max-width: 720px;
+    text-align: left;
+}
+
+.transcript-page .student-transcript-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.transcript-page .student-transcript-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+    text-align: left;
+}
+
+.transcript-page .student-transcript-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    text-align: left;
+}
+
+.transcript-page .student-transcript-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Section Headings */
+
+.transcript-page .student-transcript-content {
+    margin-top: 45px;
+}
+
+.transcript-page .student-transcript-heading {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.transcript-page .student-transcript-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.transcript-page .student-transcript-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.transcript-page .student-transcript-heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.transcript-page .student-transcript-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Student Information Card */
+
+.transcript-page .student-transcript-info-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    box-sizing: border-box;
+}
+
+.transcript-page .student-transcript-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.transcript-page .student-transcript-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background: #f7f9fd;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.transcript-page .student-transcript-info-item span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.transcript-page .student-transcript-info-item strong {
+    color: #172f52;
+    font-size: 16px;
+}
+
+.transcript-page .student-transcript-info-item strong.student-transcript-active {
+    color: #24764a;
+}
+
+/* Transcript Table */
+
+.transcript-page .student-transcript-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.transcript-page .student-transcript-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    direction: ltr;
+    box-sizing: border-box;
+}
+
+.transcript-page .student-transcript-table {
+    display: table;
+    width: 100%;
+    min-width: 750px;
+    margin: 0;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+    direction: ltr;
+    table-layout: auto;
+}
+
+.transcript-page .student-transcript-table th {
+    background: #234f83;
+    color: white;
+    padding: 20px 22px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.transcript-page .student-transcript-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 22px;
+    border-bottom: 1px solid #edf1f7;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.transcript-page .student-transcript-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.transcript-page .student-transcript-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+/* Course Code */
+
+.transcript-page .student-transcript-code {
+    display: inline-block;
+    background: #e7effb;
+    color: #28558b;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Course Name */
+
+.transcript-page .student-transcript-table td.student-transcript-course-name {
+    color: #172f52;
+    font-weight: bold;
+}
+
+/* Grade Badge */
+
+.transcript-page .student-transcript-grade {
+    display: inline-block;
+    min-width: 40px;
+    padding: 9px 12px;
+    border-radius: 20px;
+    background: #e4f7eb;
+    color: #24764a;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Academic Summary */
+
+.transcript-page .student-transcript-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.transcript-page .student-transcript-summary-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    box-sizing: border-box;
+}
+
+.transcript-page .student-transcript-summary-icon {
+    display: inline-block;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.transcript-page .student-transcript-summary-card h3 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0 0 14px;
+}
+
+.transcript-page .student-transcript-summary-card p {
+    color: #172f52;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.transcript-page .student-transcript-summary-card p small {
+    color: #64748b;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.transcript-page .student-transcript-summary-card p.student-transcript-standing {
+    color: #24764a;
+    font-size: 22px;
+}
+
+/* Note */
+
+.transcript-page .student-transcript-note {
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .transcript-page .student-transcript-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+
+    .transcript-page .student-transcript-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .transcript-page .student-transcript-main {
+        padding: 25px 5% 45px;
+    }
+
+    .transcript-page .student-transcript-hero {
+        padding: 35px 25px;
+    }
+
+    .transcript-page .student-transcript-hero-icon {
+        display: none;
+    }
+
+    .transcript-page .student-transcript-info-card {
+        padding: 20px;
+    }
+
+    .transcript-page .student-transcript-info-grid,
+    .transcript-page .student-transcript-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .transcript-page .student-transcript-heading-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .transcript-page .student-transcript-table th,
+    .transcript-page .student-transcript-table td {
+        padding: 16px;
+    }
+}
+
+/* =====================================
+   STUDENT COURSE REGISTRATION
+===================================== */
+
+body.registration-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    background-image: none;
+}
+
+/* Main Container */
+
+.registration-page .student-registration-main {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero */
+
+.registration-page .student-registration-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.registration-page .student-registration-hero-content {
+    max-width: 720px;
+    text-align: left;
+}
+
+.registration-page .student-registration-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.registration-page .student-registration-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    margin: 0 0 15px;
+    text-align: left;
+}
+
+.registration-page .student-registration-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    text-align: left;
+}
+
+.registration-page .student-registration-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Sections */
+
+.registration-page .student-registration-content {
+    margin-top: 45px;
+}
+
+.registration-page .student-registration-heading {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.registration-page .student-registration-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.registration-page .student-registration-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.registration-page .student-registration-heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.registration-page .student-registration-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Student Information */
+
+.registration-page .student-registration-info-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    box-sizing: border-box;
+}
+
+.registration-page .student-registration-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.registration-page .student-registration-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background: #f7f9fd;
+    border-radius: 12px;
+}
+
+.registration-page .student-registration-info-item span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.registration-page .student-registration-info-item strong {
+    color: #172f52;
+    font-size: 16px;
+}
+
+/* Summary Cards */
+
+.registration-page .student-registration-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.registration-page .student-registration-summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+}
+
+.registration-page .student-registration-summary-card span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.registration-page .student-registration-summary-card strong {
+    color: #172f52;
+    font-size: 34px;
+}
+
+/* Tables */
+
+.registration-page .student-registration-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.registration-page .student-registration-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    direction: ltr;
+    box-sizing: border-box;
+}
+
+.registration-page .student-registration-table {
+    display: table;
+    width: 100%;
+    min-width: 850px;
+    margin: 0;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+    direction: ltr;
+    table-layout: auto;
+}
+
+.registration-page .student-registration-table th {
+    background: #234f83;
+    color: white;
+    padding: 20px 22px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.registration-page .student-registration-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 22px;
+    border-bottom: 1px solid #edf1f7;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.registration-page .student-registration-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.registration-page .student-registration-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+.registration-page .student-registration-table td.student-registration-course-name {
+    color: #172f52;
+    font-weight: bold;
+}
+
+/* Course Code */
+
+.registration-page .student-registration-code {
+    display: inline-block;
+    background: #e7effb;
+    color: #28558b;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Seats */
+
+.registration-page .student-registration-seats {
+    display: inline-block;
+    background: #e4f7eb;
+    color: #24764a;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Buttons */
+
+.registration-page .student-register-btn {
+    background: #234f83;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 19px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-page .student-register-btn:hover {
+    background: #16375e;
+}
+
+.registration-page .student-register-btn.is-registered {
+    background: #e4f7eb;
+    color: #24764a;
+    cursor: default;
+}
+
+.registration-page .student-drop-btn {
+    background: #fff0f0;
+    color: #b63b3b;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 19px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-page .student-drop-btn:hover {
+    background: #ffe1e1;
+}
+
+/* Empty State */
+
+.registration-page .student-registration-table td.student-registration-empty {
+    text-align: center;
+    color: #94a3b8;
+    padding: 35px;
+}
+
+/* Messages */
+
+.registration-page .student-registration-message {
+    color: #24764a;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.registration-page .student-registration-message:empty {
+    display: none;
+}
+
+.registration-page .student-registration-note {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .registration-page .student-registration-hero-icon {
+        font-size: 80px;
+        margin-right: 0;
+    }
+
+    .registration-page .student-registration-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .registration-page .student-registration-main {
+        padding: 25px 5% 45px;
+    }
+
+    .registration-page .student-registration-hero {
+        padding: 35px 25px;
+    }
+
+    .registration-page .student-registration-hero-icon {
+        display: none;
+    }
+
+    .registration-page .student-registration-info-card {
+        padding: 20px;
+    }
+
+    .registration-page .student-registration-info-grid,
+    .registration-page .student-registration-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-page .student-registration-heading-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .registration-page .student-registration-table th,
+    .registration-page .student-registration-table td {
+        padding: 16px;
+    }
+}
+
+/* =====================================
+   STUDENT MY ATTENDANCE
+===================================== */
+
+body.my-attendance-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    background-image: none;
+}
+
+/* Main Container */
+
+.my-attendance-page .student-attendance-main {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 5% 75px;
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+
+.my-attendance-page .student-attendance-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 245px;
+    padding: 45px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        115deg,
+        #142d50 0%,
+        #234f83 65%,
+        #3979b7 100%
+    );
+
+    box-shadow: 0 12px 30px rgba(22, 49, 82, 0.14);
+}
+
+.my-attendance-page .student-attendance-hero-content {
+    max-width: 720px;
+    text-align: left;
+}
+
+.my-attendance-page .student-attendance-label {
+    display: inline-block;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.my-attendance-page .student-attendance-hero h1 {
+    color: white;
+    font-size: clamp(28px, 3vw, 39px);
+    line-height: 1.3;
+    margin: 0 0 15px;
+    text-align: left;
+}
+
+.my-attendance-page .student-attendance-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    text-align: left;
+}
+
+.my-attendance-page .student-attendance-hero-icon {
+    font-size: 110px;
+    opacity: 0.3;
+    transform: rotate(-10deg);
+    margin-right: 30px;
+}
+
+/* Section Headings */
+
+.my-attendance-page .student-attendance-content {
+    margin-top: 45px;
+}
+
+.my-attendance-page .student-attendance-heading {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.my-attendance-page .student-attendance-heading h2 {
+    color: #172f52;
+    font-size: 27px;
+    margin: 0 0 9px;
+}
+
+.my-attendance-page .student-attendance-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0;
+}
+
+.my-attendance-page .student-attendance-heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.my-attendance-page .student-attendance-count {
+    display: inline-block;
+    background: #e1ecfa;
+    color: #28558b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+/* Summary Cards */
+
+.my-attendance-page .student-attendance-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.my-attendance-page .student-attendance-summary-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    box-sizing: border-box;
+}
+
+.my-attendance-page .student-attendance-card-icon {
+    font-size: 29px;
+}
+
+.my-attendance-page .student-attendance-summary-card h3 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.my-attendance-page .student-attendance-summary-card strong {
+    color: #172f52;
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+/* Table Card */
+
+.my-attendance-page .student-attendance-table-card {
+    background: white;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(21, 46, 82, 0.06);
+    overflow: hidden;
+}
+
+.my-attendance-page .student-attendance-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    direction: ltr;
+    box-sizing: border-box;
+}
+
+.my-attendance-page .student-attendance-table {
+    display: table;
+    width: 100%;
+    min-width: 850px;
+    margin: 0;
+    border-collapse: collapse;
+    background: white;
+    text-align: left;
+    direction: ltr;
+    table-layout: auto;
+}
+
+.my-attendance-page .student-attendance-table th {
+    background: #234f83;
+    color: white;
+    padding: 20px 22px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.my-attendance-page .student-attendance-table td {
+    color: #475569;
+    font-size: 14px;
+    padding: 22px;
+    border-bottom: 1px solid #edf1f7;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.my-attendance-page .student-attendance-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.my-attendance-page .student-attendance-table tbody tr:hover {
+    background: #f8fbff;
+}
+
+.my-attendance-page .student-attendance-table td.student-attendance-course-name {
+    color: #172f52;
+    font-weight: bold;
+}
+
+/* Attendance Percentage */
+
+.my-attendance-page .student-attendance-percentage {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 110px;
+}
+
+.my-attendance-page .student-attendance-percentage strong {
+    color: #172f52;
+    font-size: 14px;
+}
+
+.my-attendance-page .student-attendance-progress-track {
+    width: 100%;
+    height: 7px;
+    background: #e8edf4;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.my-attendance-page .student-attendance-progress-bar {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.my-attendance-page .student-attendance-progress-bar.good {
+    background: #36a66b;
+}
+
+.my-attendance-page .student-attendance-progress-bar.warning {
+    background: #e3a13c;
+}
+
+/* Status Badges */
+
+.my-attendance-page .student-attendance-status {
+    display: inline-block;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.my-attendance-page .student-attendance-status.good {
+    background: #e4f7eb;
+    color: #24764a;
+}
+
+.my-attendance-page .student-attendance-status.warning {
+    background: #fff0e4;
+    color: #a65a20;
+}
+
+/* Note */
+
+.my-attendance-page .student-attendance-note {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+
+    .my-attendance-page .student-attendance-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .my-attendance-page .student-attendance-main {
+        padding: 25px 5% 45px;
+    }
+
+    .my-attendance-page .student-attendance-hero {
+        padding: 35px 25px;
+    }
+
+    .my-attendance-page .student-attendance-hero-icon {
+        display: none;
+    }
+
+    .my-attendance-page .student-attendance-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .my-attendance-page .student-attendance-heading-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .my-attendance-page .student-attendance-table th,
+    .my-attendance-page .student-attendance-table td {
+        padding: 16px;
+    }
+}
+
+/* Drop Course Confirmation */
+
+.drop-modal-overlay[hidden] {
+    display: none;
+}
+
+.drop-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 25, 50, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.drop-modal-box {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 18px;
+    padding: 35px 28px;
+    text-align: center;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.2);
+}
+
+.drop-modal-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.drop-modal-box h2 {
+    color: #142d50;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.drop-modal-box p {
+    color: #66758a;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.drop-modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.drop-modal-actions button {
+    border: none;
+    border-radius: 9px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.drop-modal-cancel {
+    background: #edf1f6;
+    color: #142d50;
+}
+
+.drop-modal-cancel:hover {
+    background: #dce5ef;
+}
+
+.drop-modal-confirm {
+    background: #c93c49;
+    color: white;
+}
+
+.drop-modal-confirm:hover {
+    background: #ad2936;
+}
+
+.drop-modal-confirm:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}

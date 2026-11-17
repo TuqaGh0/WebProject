@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Smart University</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="register-page">
+
+    <header class="register-navbar">
+        <div class="logo">🎓 Smart University</div>
+
+        <nav class="register-nav-links">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="register-main">
+
+        <div class="register-card">
+
+            <h1>Create Account</h1>
+
+            <p class="register-subtitle">
+                Join Smart University and start your journey.
+            </p>
+
+            <form id="register-form" autocomplete="off">
+
+                <label for="user-role">Register As</label>
+                <select id="user-role" required>
+                    <option value="">Select your role</option>
+                    <option value="student">Student</option>
+                    <option value="doctor">Doctor</option>
+                </select>
+
+                <label for="full-name">Full Name</label>
+                <input
+                    type="text"
+                    id="full-name"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="university-id">University ID</label>
+                <input
+                    type="text"
+                    id="university-id"
+                    placeholder="Enter your university ID"
+                    required
+                >
+
+                <label for="email">University Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your university email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="account_password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    autocomplete="off"
+                    required
+                >
+
+                <label for="confirm-password">
+                    Confirm Password
+                </label>
+                <input
+                    type="password"
+                    id="confirm-password"
+                    name="confirm_account_password"
+                    placeholder="Confirm your password"
+                    minlength="8"
+                    autocomplete="off"
+                    required
+                >
+
+                <p
+                    id="register-message"
+                    class="register-message"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+                <button type="submit" class="register-button">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="register-login-link">
+                Already have an account?
+                <a href="login.html">Login Here</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <script>
+        document.getElementById("register-form")
+            .addEventListener("submit", async function(event) {
+
+                event.preventDefault();
+
+                const message =
+                    document.getElementById("register-message");
+
+                const button =
+                    document.querySelector(".register-button");
+
+                const data = {
+                    role: document.getElementById("user-role").value,
+                    full_name: document.getElementById("full-name").value.trim(),
+                    university_id: document.getElementById("university-id").value.trim(),
+                    email: document.getElementById("email").value.trim(),
+                    password: document.getElementById("password").value,
+                    confirm_password: document.getElementById("confirm-password").value
+                };
+
+                if (data.password !== data.confirm_password) {
+                    message.textContent = "Passwords do not match!";
+                    message.style.color = "#dc2626";
+                    return;
+                }
+
+                button.disabled = true;
+                button.textContent = "Creating Account...";
+
+                message.textContent = "Creating account...";
+                message.style.color = "#475569";
+
+                try {
+                    const response = await fetch("api/register.php", {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify(data)
+                    });
+
+                    const result = await response.json();
+
+                    message.textContent = result.message;
+
+                    message.style.color = result.success
+                        ? "#15803d"
+                        : "#dc2626";
+
+                    if (result.success) {
+                        document.getElementById("register-form").reset();
+                    }
+
+                } catch (error) {
+                    message.textContent =
+                        "Something went wrong. Please try again.";
+
+                    message.style.color = "#dc2626";
+
+                    console.error(error);
+
+                } finally {
+                    button.disabled = false;
+                    button.textContent = "Create Account";
+                }
+            });
+    </script>
+
+</body>
+</html>

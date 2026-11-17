@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Smart University</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-page">
+
+    <header class="login-navbar">
+        <div class="logo">🎓 Smart University</div>
+        <a href="index.html">Home</a>
+    </header>
+
+    <main class="login-main">
+
+        <div class="login-card">
+
+            <h1>Welcome Back!</h1>
+            <p class="login-subtitle">
+                Sign in to your Smart University account
+            </p>
+
+            <form id="login-form">
+
+                <label for="user-role">Login As</label>
+                <select id="user-role" required>
+                    <option value="">Select your role</option>
+                    <option value="student">Student</option>
+                    <option value="doctor">Doctor</option>
+                </select>
+
+                <label for="user-id">University ID</label>
+                <input
+                    type="text"
+                    id="user-id"
+                    placeholder="Enter your university ID"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="login-button">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="register-link">
+                Don't have an account?
+                <a href="register.html">Create New Account</a>
+            </p>
+
+        </div>
+
+    </main>
+
+   
+
+<script>
+document.getElementById("login-form").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const role = document.getElementById("user-role").value;
+    const universityId = document.getElementById("user-id").value.trim();
+    const password = document.getElementById("password").value;
+
+    if (!role || !universityId || !password) {
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    const button = document.querySelector(".login-button");
+    button.disabled = true;
+    button.textContent = "Logging in...";
+
+    try {
+        const response = await fetch("api/login.php", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                role: role,
+                university_id: universityId,
+                password: password
+            })
+        });
+
+        const result = await response.json();
+
+        console.log("Login result:", result);
+        console.log("Selected role:", role);
+
+        if (result.success) {
+            if (result.role === "student") {
+                window.location.assign("dashboard.php");
+            } else if (result.role === "doctor") {
+window.location.href = "/Smart-University-Portal/doctor-dashboard.php";
+            } else {
+                alert("Unknown account role.");
+            }
+        } else {
+            alert(result.message || "Login failed.");
+        }
+
+    } catch (error) {
+        alert("Something went wrong. Please try again.");
+        console.error(error);
+
+    } finally {
+        button.disabled = false;
+        button.textContent = "Login";
+    }
+});
+</script>
+
+
+</body>
+</html>
+
