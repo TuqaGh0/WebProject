@@ -1,6 +1,19 @@
 
 <?php
-session_start();
+require_once __DIR__ . '/../config/session.php';
+portalSession();
+
+if (($_SESSION['role'] ?? '') === 'admin') {
+    if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+        http_response_code(405);
+        exit;
+    }
+    $token = $_POST['csrf'] ?? null;
+    if (!is_string($token) || !isset($_SESSION['csrf']) || !hash_equals($_SESSION['csrf'], $token)) {
+        http_response_code(403);
+        exit;
+    }
+}
 
 $_SESSION = [];
 

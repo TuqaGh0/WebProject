@@ -54,12 +54,19 @@ require_once __DIR__ . "/config/student-auth.php";
                 </div>
 
                 <span class="student-services-count">
-                    9 Services
+                    10 Services
                 </span>
 
             </div>
 
             <div class="student-dashboard-grid">
+
+                <a href="academic-advisor.php" class="student-dashboard-card">
+                    <div class="student-card-icon student-icon-blue" aria-hidden="true">&#128172;</div>
+                    <h3>Academic Advisor</h3>
+                    <p>Ask Daleel about academic policies and the Computer Engineering study plan.</p>
+                    <span class="student-card-arrow" aria-hidden="true">&rarr;</span>
+                </a>
 
                 <!-- My Courses -->
                 <a href="courses.php" class="student-dashboard-card">

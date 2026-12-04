@@ -32,6 +32,7 @@
                     <option value="">Select your role</option>
                     <option value="student">Student</option>
                     <option value="doctor">Doctor</option>
+                    <option value="admin">Administrator</option>
                 </select>
 
                 <label for="user-id">University ID</label>
@@ -106,7 +107,9 @@ document.getElementById("login-form").addEventListener("submit", async function(
             if (result.role === "student") {
                 window.location.assign("dashboard.php");
             } else if (result.role === "doctor") {
-window.location.href = "/Smart-University-Portal/doctor-dashboard.php";
+                window.location.assign("doctor-dashboard.php");
+            } else if (result.role === "admin") {
+                window.location.assign("admin-dashboard.php");
             } else {
                 alert("Unknown account role.");
             }

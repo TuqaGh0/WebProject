@@ -29,9 +29,11 @@ function shortDay($day) {
 }
 
 $studentId = (int)$_SESSION['user_id'];
-$semester = 'First';
-$academicYear = '2026/2027';
-$semesterLabel = $semester . ' ' . $academicYear;
+require_once __DIR__ . '/config/academic-semester.php';
+$activeTerm = activeAcademicSemester($pdo);
+$semester = $activeTerm['semester'] ?? '';
+$academicYear = $activeTerm['academic_year'] ?? '';
+$semesterLabel = $activeTerm ? $semester . ' ' . $academicYear : 'No active semester';
 
 $message = $_SESSION['registration_message'] ?? '';
 unset($_SESSION['registration_message']);
@@ -86,6 +88,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         try {
             $pdo->beginTransaction();
+            $lockedTerm = activeAcademicSemester($pdo, true);
+            if (!$lockedTerm || $lockedTerm['id'] !== ($activeTerm['id'] ?? null) || !$lockedTerm['can_register']) {
+                $pdo->rollBack();
+                $_SESSION['registration_message'] = 'Course registration is closed.';
+                header('Location: registration.php', true, 303);
+                exit;
+            }
 
             // Lock student to prevent simultaneous registration requests
             $lock = $pdo->prepare("

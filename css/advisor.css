@@ -1,0 +1,59 @@
+.advisor-page {
+    max-width: 880px;
+    text-align: left;
+}
+
+.advisor-panel,
+.advisor-messages article {
+    background: #fff;
+    border: 1px solid #dbe6f7;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+.advisor-messages article {
+    margin-bottom: .75rem;
+    background: #f5f8fe;
+    overflow-wrap: anywhere;
+}
+
+.advisor-messages p {
+    white-space: pre-wrap;
+}
+
+.advisor-panel label {
+    display: block;
+    font-weight: 700;
+    margin: .75rem 0 .35rem;
+}
+
+.advisor-panel textarea,
+.advisor-panel select {
+    box-sizing: border-box;
+    max-width: 100%;
+    border: 1px solid #829dc2;
+    border-radius: 6px;
+    padding: .55rem;
+    font: inherit;
+}
+
+.advisor-panel textarea {
+    width: 100%;
+    resize: vertical;
+}
+
+.advisor-panel button {
+    border: 0;
+    border-radius: 6px;
+    background: #2463b4;
+    color: #fff;
+    font: inherit;
+    padding: .65rem .9rem;
+    margin: .25rem .25rem .25rem 0;
+    cursor: pointer;
+}
+
+.advisor-panel button:disabled {
+    opacity: .65;
+    cursor: wait;
+}

@@ -18,6 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
       { name: "Transcript", link: "transcript.php" },
       { name: "Attendance", link: "my-attendance.php" },
         { name: "Registration", link: "registration.php" },
+        { name: "Academic Advisor", link: "academic-advisor.php" },
         { name: "Home", link: "index.html" },
         { name: "Logout", link: "api/logout.php" }
     ];

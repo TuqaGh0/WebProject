@@ -12,8 +12,10 @@ function displayTime($time) {
 }
 
 $doctorId = (int)$_SESSION['user_id'];
-$semester = 'First';
-$academicYear = '2026/2027';
+require_once __DIR__ . '/config/academic-semester.php';
+$activeTerm = activeAcademicSemester($pdo);
+$semester = $activeTerm['semester'] ?? '';
+$academicYear = $activeTerm['academic_year'] ?? '';
 
 $days = [
     'Sunday', 'Monday', 'Tuesday', 'Wednesday',
