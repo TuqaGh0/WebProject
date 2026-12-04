@@ -27,7 +27,7 @@ if ($activeTerm) {
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Administration Dashboard - Smart University</title>
+    <title>Admin Portal - Smart University</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/admin.css">
 </head>
@@ -37,8 +37,7 @@ if ($activeTerm) {
     <section class="student-welcome" aria-labelledby="admin-welcome">
         <div class="student-welcome-content">
             <span class="student-welcome-label">ADMIN PORTAL</span>
-            <h1 id="admin-welcome">Administration Dashboard</h1>
-            <p>Signed in as <?= htmlspecialchars($_SESSION['full_name'], ENT_QUOTES, 'UTF-8') ?></p>
+            <h1 id="admin-welcome">Welcome, <?= htmlspecialchars($_SESSION['full_name'], ENT_QUOTES, 'UTF-8') ?></h1>
         </div>
         <div class="student-welcome-decoration" aria-hidden="true">&#127963;</div>
     </section>
