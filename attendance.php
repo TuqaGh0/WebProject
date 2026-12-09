@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/config/doctor-auth.php';
 require_once __DIR__ . '/config/db.php';

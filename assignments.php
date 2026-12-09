@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/config/student-auth.php';
 require_once __DIR__ . '/config/db.php';
@@ -164,10 +163,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         $existingStmt = $pdo->prepare("
-            SELECT id
+            SELECT id, grade
             FROM submissions
             WHERE assignment_id = ?
               AND student_id = ?
+            FOR UPDATE
         ");
 
         $existingStmt->execute([
@@ -175,10 +175,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $studentId
         ]);
 
-        if ($existingStmt->fetchColumn()) {
-            throw new RuntimeException(
-                'You have already submitted this assignment.'
-            );
+        $existing = $existingStmt->fetch(PDO::FETCH_ASSOC);
+        $editing = ($_POST['submission_action'] ?? 'submit') === 'edit';
+        if ($editing && (!$existing || $existing['grade'] !== null)) {
+            throw new RuntimeException('This submission cannot be edited.');
+        }
+        if (!$editing && $existing) {
+            throw new RuntimeException('You have already submitted this assignment.');
         }
 
         $file = $_FILES['submission_file'] ?? [];
@@ -221,6 +224,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             );
         }
 
+        if (time() > $deadline) {
+            throw new RuntimeException('The submission deadline has passed.');
+        }
+        if ($editing) {
+            $update = $pdo->prepare("UPDATE submissions SET file_path = ?, submitted_at = NOW() WHERE id = ? AND student_id = ? AND grade IS NULL");
+            $update->execute([$storedName, $existing['id'], $studentId]);
+            if ($update->rowCount() !== 1) {
+                throw new RuntimeException('This submission cannot be edited.');
+            }
+        } else {
         $insertStmt = $pdo->prepare("
             INSERT INTO submissions
                 (assignment_id, student_id, file_path, submitted_at)
@@ -233,11 +246,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $storedName
         ]);
 
+        }
+
         $pdo->commit();
 
         $_SESSION['student_assignment_notice'] = [
             'type' => 'success',
-            'text' => 'Assignment submitted successfully!'
+            'text' => $editing ? 'Submission updated successfully!' : 'Assignment submitted successfully!'
         ];
 
     } catch (Throwable $e) {
@@ -503,10 +518,11 @@ $assignments = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                             $task['due_date']
                                         );
 
-                                        $expired = $deadline &&
+                                        $expired = !$deadline ||
                                             time() > $deadline;
 
                                         $canSubmit = !$submitted && !$expired;
+                                        $canEdit = $submitted && !$expired && $task['grade'] === null;
 
                                         $dueLabel = date(
                                             'M d, Y',
@@ -629,6 +645,10 @@ $assignments = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
                                                 <?php elseif ($submitted): ?>
 
+                                                    <?php if ($canEdit): ?>
+                                                        <button type="button" class="student-submit-btn open-submission" data-mode="edit" data-id="<?= (int)$task['id'] ?>" data-title="<?= h($task['title']) ?>">Edit Submission</button>
+                                                    <?php endif; ?>
+
                                                     <span class="student-submitted-label">
                                                         Submitted
                                                     </span>
@@ -677,8 +697,8 @@ $assignments = $stmt->fetchAll(PDO::FETCH_ASSOC);
             <div class="student-assignments-heading">
 
                 <div>
-                    <h2>Submit Assignment</h2>
-                    <p>Select your completed assignment file.</p>
+                    <h2 id="submission-heading">Submit Assignment</h2>
+                    <p id="submission-description">Select your completed assignment file.</p>
                 </div>
 
             </div>
@@ -690,6 +710,7 @@ $assignments = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     enctype="multipart/form-data"
                     id="submission-form"
                 >
+                    <input type="hidden" name="submission_action" id="submission-action" value="submit">
 
                     <input
                         type="hidden"
@@ -739,7 +760,7 @@ $assignments = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
                         <button
                             type="submit"
-                            class="confirm-submit-btn"
+                            class="confirm-submit-btn" id="submission-confirm"
                         >
                             Submit Assignment
                         </button>
@@ -795,6 +816,11 @@ $assignments = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     selectedAssignment.textContent =
                         button.dataset.title;
 
+                    const editing = button.dataset.mode === 'edit';
+                    document.getElementById('submission-action').value = editing ? 'edit' : 'submit';
+                    document.getElementById('submission-heading').textContent = editing ? 'Edit Submission' : 'Submit Assignment';
+                    document.getElementById('submission-description').textContent = editing ? 'Choose a replacement file. Your current submission stays saved until the update succeeds.' : 'Select your completed assignment file.';
+                    document.getElementById('submission-confirm').textContent = editing ? 'Save Changes' : 'Submit Assignment';
                     fileInput.value = '';
                     message.textContent = '';
 

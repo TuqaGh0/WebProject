@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . "/config/doctor-auth.php";
 require_once __DIR__ . "/config/db.php";
@@ -14,27 +13,28 @@ $stmt = $pdo->prepare("
         c.credit_hours,
         cs.id AS section_id,
         cs.section_number,
+        cs.semester,
+        cs.academic_year,
         COUNT(DISTINCT e.student_id) AS student_count
-    FROM courses c
-    LEFT JOIN course_sections cs
-        ON cs.course_id = c.id
-        AND cs.doctor_id = :section_doctor_id
+    FROM course_sections cs
+    JOIN courses c ON c.id = cs.course_id
     LEFT JOIN enrollments e
         ON e.section_id = cs.id
-    WHERE c.doctor_id = :course_doctor_id
+    WHERE cs.doctor_id = :doctor_id
     GROUP BY
         c.id,
         c.course_code,
         c.course_name,
         c.credit_hours,
         cs.id,
-        cs.section_number
-    ORDER BY c.course_code, cs.section_number
+        cs.section_number,
+        cs.semester,
+        cs.academic_year
+    ORDER BY cs.academic_year DESC, cs.semester, c.course_code, cs.section_number
 ");
 
 $stmt->execute([
-    "section_doctor_id" => $doctorId,
-    "course_doctor_id" => $doctorId
+    "doctor_id" => $doctorId
 ]);
 
 $courses = $stmt->fetchAll(PDO::FETCH_ASSOC);
@@ -63,7 +63,7 @@ $courseCount = count(array_unique(array_column($courses, "id")));
         <nav class="nav-links">
             <a href="doctor-dashboard.php">Dashboard</a>
              <a href="manage-course-offerings.php">
-                Course Offerings
+                Assigned Sections
             </a>
 
             <a href="manage-grades.php">
@@ -110,7 +110,7 @@ $courseCount = count(array_unique(array_column($courses, "id")));
 
                 <div>
                     <h2>Teaching Courses</h2>
-                    <p>Overview of your current teaching courses.</p>
+                    <p>Course sections assigned to you by semester.</p>
                 </div>
 
                 <span class="doctor-courses-count">
@@ -132,6 +132,7 @@ $courseCount = count(array_unique(array_column($courses, "id")));
                                 <th>Course Code</th>
                                 <th>Course Name</th>
                                 <th>Credit Hours</th>
+                                <th>Semester</th>
                                 <th>Section</th>
                                 <th>Enrolled Students</th>
                                 <th>Action</th>
@@ -143,7 +144,7 @@ $courseCount = count(array_unique(array_column($courses, "id")));
                             <?php if (empty($courses)): ?>
 
                                 <tr>
-                                    <td colspan="6" style="text-align:center; padding:25px;">
+                                    <td colspan="7" style="text-align:center; padding:25px;">
                                         No courses assigned yet.
                                     </td>
                                 </tr>
@@ -171,13 +172,8 @@ $courseCount = count(array_unique(array_column($courses, "id")));
                                             <?php echo (int)$course["credit_hours"]; ?>
                                         </td>
 
-                                        <td>
-                                            <?php
-                                            echo $course["section_number"] !== null
-                                                ? htmlspecialchars((string)$course["section_number"])
-                                                : "Not assigned";
-                                            ?>
-                                        </td>
+                                        <td><?= htmlspecialchars($course["semester"] . " " . $course["academic_year"]) ?></td>
+                                        <td><?= (int) $course["section_number"] ?></td>
 
                                         <td>
                                             <span class="doctor-students-count">

@@ -1,0 +1,71 @@
+.reg-page { color: #172c4c; }
+.reg-tabs, .reg-actions, .reg-heading { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+.reg-tabs { margin: 1rem 0; padding: .6rem; background: #e9f0fa; border-radius: 14px; }
+.reg-tabs a { display: block; padding: .55rem .75rem; border-radius: 9px; color: #1d4175; font-weight: 650; }
+.reg-tabs a[aria-current] { color: #fff; background: #123b72; }
+.reg-heading { justify-content: space-between; }
+.reg-panel h3 { margin: 1.1rem 0 .5rem; }
+.reg-panel p { margin: .65rem 0; }
+.reg-fields { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin: .85rem 0; }
+.reg-fields label { display: grid; gap: .25rem; min-width: min(9rem, 100%); font-weight: 600; }
+.reg-fields select, .reg-fields input:not([type=checkbox]) { border: 1px solid #bac9dc; border-radius: 8px; padding: .5rem; color: inherit; background: #fff; max-width: 100%; min-height: 2.3rem; }
+.reg-meetings, .reg-operation, .reg-preview { background: #f2f6fb; border: 1px solid #d8e4f2; border-radius: 12px; padding: .85rem; margin: .7rem 0; }
+.reg-meeting { margin: .4rem 0; }
+.reg-danger { border: 0; background: #ae2339; color: #fff; padding: .5rem .65rem; border-radius: 8px; cursor: pointer; }
+.reg-error, .reg-notice, .reg-empty { border-radius: 8px; padding: .65rem; }
+.reg-error { background: #fdecef; color: #8a1830; }
+.reg-notice { background: #e8f7ee; color: #156440; }
+.reg-empty { background: #f0f4fa; }
+.registration-scroll { max-width: 100%; overflow: auto; margin: .7rem 0; }
+.registration-table { border-collapse: collapse; width: 100%; text-align: left; font-size: .92rem; }
+.registration-table th, .registration-table td { padding: .65rem; vertical-align: top; border-bottom: 1px solid #dee7f3; }
+.registration-table thead th { background: #e8f0fb; color: #153c70; }
+.registration-table td form { margin: .25rem 0; }
+.reg-status { display: inline-block; border-radius: 999px; padding: .15rem .45rem; background: #e9edf2; }
+.reg-status[data-status="Available"] { color: #145f3e; background: #dff4e8; }
+.reg-status[data-status="Nearly Full"] { color: #894400; background: #ffebcd; }
+.reg-status[data-status="Full"] { color: #982239; background: #fce4e8; }
+.reg-panel progress { accent-color: #2561af; width: 100%; max-width: 10rem; }
+.reg-calendar { min-width: 850px; table-layout: fixed; }
+.reg-calendar th:first-child { width: 4rem; }
+.reg-event { display: grid; gap: .15rem; border-left: 4px solid #2f69bc; background: #e7f0ff; color: #163763; padding: .4rem; margin: .25rem 0; border-radius: 5px; }
+.reg-event[data-color="1"] { border-color: #007e77; background: #e1f6f2; }
+.reg-event[data-color="2"] { border-color: #7d46b3; background: #f0e6fc; }
+.reg-event[data-color="3"] { border-color: #bb651b; background: #fff0df; }
+.reg-event[data-color="4"] { border-color: #a43b68; background: #fbe7ef; }
+.reg-results { list-style: none; padding: 0; }
+.reg-results li { padding: .6rem; border-bottom: 1px solid #e1e8f3; }
+.reg-results span { display: block; }
+.reg-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); gap: 1rem; }
+.reg-bar { display: grid; grid-template-columns: 1fr 5rem 3rem; align-items: center; gap: .6rem; margin: .35rem 0; }
+.reg-checks { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; }
+.reg-operation fieldset { border: 0; padding: 0; min-width: 0; }
+.reg-operation fieldset:disabled { opacity: .55; }
+.reg-panel [hidden] { display: none; }
+@media print {
+    .no-print, .admin-navbar, .reg-page .student-welcome { display: none !important; }
+    .reg-page, .reg-panel { margin: 0; padding: 0; width: 100%; max-width: none; background: #fff; box-shadow: none; }
+    .registration-scroll { overflow: visible; }
+    .reg-calendar { min-width: 0; }
+    .registration-table { font-size: 9pt; }
+    .registration-table th, .registration-table td { padding: .25rem; }
+    .registration-table tr { break-inside: avoid; }
+}
+
+
+.admin-portal .reg-page form[data-section-editor], .admin-portal .reg-page form[data-copy-editor] { display: block; }
+
+.reg-page .admin-panel { margin-top: 1rem; }
+.reg-page .student-welcome-label { color: #fff; }
+.reg-page .admin-dashboard-stats dt { color: #345272; font-size: .92rem; font-weight: 600; }
+.reg-page .admin-dashboard-stats dd { margin: .3rem 0 0; color: #163a69; line-height: 1.12; font-size: 1.32rem; font-weight: 750; }
+.reg-page .admin-dashboard-stats > div { min-width: 0; overflow-wrap: anywhere; }
+.reg-tabs a { text-decoration: none; }
+.reg-tabs a:hover, .reg-tabs a:focus-visible { text-decoration: underline; }
+.reg-page .reg-heading h2 { margin: 0; color: #174576; }
+.reg-page .reg-heading a, .reg-page .reg-actions a { color: #184b87; }
+.reg-page .reg-heading { margin-bottom: .65rem; }
+.reg-meeting label { min-width: min(8rem, 100%); }
+@media print {
+    .reg-page .admin-panel { margin: 0; padding: 0; border: 0; }
+}

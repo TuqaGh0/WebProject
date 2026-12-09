@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . "/config/doctor-auth.php";
 require_once __DIR__ . "/config/db.php";
@@ -25,12 +24,10 @@ if ($sectionId && $sectionId > 0) {
         JOIN courses c ON c.id = cs.course_id
         WHERE cs.id = ?
           AND cs.doctor_id = ?
-          AND c.doctor_id = ?
     ");
 
     $stmt->execute([
         $sectionId,
-        $doctorId,
         $doctorId
     ]);
 

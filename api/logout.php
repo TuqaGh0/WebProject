@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/session.php';
 portalSession();
@@ -33,7 +32,7 @@ if (ini_get("session.use_cookies")) {
 
 session_destroy();
 
-header("Location: /Smart-University-Portal/login.html");
+header("Location: /WebProject/login.html");
 exit;
 ?>
 

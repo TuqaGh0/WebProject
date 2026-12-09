@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . "/config/student-auth.php";
 require_once __DIR__ . "/config/db.php";
@@ -16,11 +15,13 @@ function h($value) {
 // Student information
 $studentStmt = $pdo->prepare("
     SELECT
-        full_name,
-        student_number
-    FROM users
-    WHERE id = ?
-      AND role = 'student'
+        u.full_name,
+        u.student_number,
+        m.major_name
+    FROM users u
+    LEFT JOIN majors m ON m.id = u.major_id
+    WHERE u.id = ?
+      AND u.role = 'student'
     LIMIT 1
 ");
 
@@ -223,7 +224,7 @@ if ($attemptedHours === 0) {
                     <div class="student-transcript-info-item">
                         <span>Major</span>
                         <strong>
-                            Not Specified
+                            <?= h($student['major_name'] ?? 'Not Specified') ?>
                         </strong>
                     </div>
 

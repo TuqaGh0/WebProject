@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/config/doctor-auth.php';
 require_once __DIR__ . '/config/db.php';
@@ -250,6 +249,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             $pdo->beginTransaction();
 
+            $sectionOwner = $pdo->prepare('SELECT id FROM course_sections WHERE id = ? AND doctor_id = ? FOR UPDATE');
+            $sectionOwner->execute([$sectionId, $doctorId]);
+            if (!$sectionOwner->fetchColumn()) {
+                throw new RuntimeException('Choose one of your teaching sections.');
+            }
+
             $previous = null;
 
             if ($action === 'update') {
@@ -476,19 +481,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 );
             }
 
-            $countStmt = $pdo->prepare("
-                SELECT COUNT(*)
-                FROM submissions
+            $deleteSubmissionsStmt = $pdo->prepare("
+                DELETE FROM submissions
                 WHERE assignment_id = ?
             ");
 
-            $countStmt->execute([$assignmentId]);
-
-            if ((int)$countStmt->fetchColumn() > 0) {
-                throw new RuntimeException(
-                    'Cannot delete an assignment with submissions.'
-                );
-            }
+            $deleteSubmissionsStmt->execute([$assignmentId]);
 
             $deleteStmt = $pdo->prepare("
                 DELETE FROM assignments
@@ -673,6 +671,18 @@ $assignments = $assignmentsStmt->fetchAll(PDO::FETCH_ASSOC);
             font: inherit;
         }
 
+        .assignment-actions .delete-btn {
+            background: #b91c1c;
+            color: white;
+            border: 1px solid #b91c1c;
+            border-radius: 8px;
+            padding: 8px 14px;
+        }
+
+        .assignment-actions .delete-btn:hover {
+            background: #991b1b;
+        }
+
         .assignment-action-btn:disabled {
             opacity: 0.5;
             cursor: not-allowed;
@@ -737,7 +747,7 @@ $assignments = $assignmentsStmt->fetchAll(PDO::FETCH_ASSOC);
             <a href="manage-course-offerings.php">Course Offerings</a>
             
             <a href="manage-grades.php">
-                Manage Grades
+                Manage Grades</a>
             <a href="manage-assignments.php">Manage Assignments</a>
             <a href="attendance.php">Attendance</a>
             <a href="index.html">Home</a>
@@ -1221,24 +1231,9 @@ $assignments = $assignmentsStmt->fetchAll(PDO::FETCH_ASSOC);
                                                     Edit
                                                 </a>
 
-                                                <?php if (
-                                                    (int)$assignment['submission_count'] > 0
-                                                ): ?>
-
-                                                    <button
-                                                        type="button"
-                                                        class="assignment-action-btn delete-btn"
-                                                        disabled
-                                                        title="Cannot delete an assignment with submissions"
-                                                    >
-                                                        Protected
-                                                    </button>
-
-                                                <?php else: ?>
-
-                                                    <form
+                                                <form
                                                         method="post"
-                                                        onsubmit="return confirm('Delete this assignment and its attachment?');"
+                                                        onsubmit="return confirm('Permanently delete this assignment, all student submissions, grades and feedback? This cannot be undone.');"
                                                     >
 
                                                         <input
@@ -1267,8 +1262,6 @@ $assignments = $assignmentsStmt->fetchAll(PDO::FETCH_ASSOC);
                                                         </button>
 
                                                     </form>
-
-                                                <?php endif; ?>
 
                                             </div>
 

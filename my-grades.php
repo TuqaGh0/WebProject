@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/config/student-auth.php';
 require_once __DIR__ . '/config/db.php';
@@ -105,13 +104,26 @@ foreach ($marksStmt->fetchAll(PDO::FETCH_ASSOC) as $row) {
             font-weight: bold;
         }
 
+        .my-grades-hero > div:first-child {
+            text-align: left;
+        }
+
+        .my-grades-hero .my-grades-label {
+            display: block;
+            text-align: left;
+        }
+
         .my-grades-hero h1 {
+            color: #ffffff !important;
+            text-align: left;
+            font-weight: 700;
             font-size: 32px;
             margin: 10px 0;
         }
 
         .my-grades-hero p {
-            color: #e2e8f0;
+            text-align: left;
+            color: #ffffff;
             max-width: 600px;
             line-height: 1.7;
         }

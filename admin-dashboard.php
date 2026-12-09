@@ -76,12 +76,14 @@ if ($activeTerm) {
                 ['admin-academics.php?view=courses', 'Courses', '&#128218;', 'orange'],
                 ['admin-academics.php?view=major_courses', 'Study Plans', '&#128203;', 'pink'],
                 ['admin-semesters.php', 'Academic Semesters', '&#128197;', 'blue'],
+                ['admin-registration.php', 'Registration Management', '&#128467;', 'teal'],
                 ['admin-audit-log.php', 'Audit Log', '&#128196;', 'purple'],
             ] as [$url, $label, $icon, $color]): ?>
                 <?php $action = $label === 'Audit Log' ? 'View Audit Log' : 'Manage ' . $label; ?>
                 <a class="student-dashboard-card admin-management-card" href="<?= $url ?>" aria-label="<?= $action ?>">
                     <span class="student-card-icon student-icon-<?= $color ?>" aria-hidden="true"><?= $icon ?></span>
                     <h3><?= $label ?></h3>
+                    <?php if ($label === 'Registration Management'): ?><p>Manage course offerings, sections, schedules, and student registrations.</p><?php endif ?>
                     <span class="admin-button" aria-hidden="true"><?= $action ?> &rarr;</span>
                 </a>
             <?php endforeach ?>

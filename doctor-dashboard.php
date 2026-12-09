@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . "/config/doctor-auth.php";
 ?>
@@ -22,7 +21,7 @@ require_once __DIR__ . "/config/doctor-auth.php";
             gap: 20px;
         }
 
-        /* Course Offerings icon */
+        /* Assigned Sections icon */
         .doctor-icon-orange {
             background: #fff0df;
             color: #b86b18;
@@ -160,7 +159,7 @@ require_once __DIR__ . "/config/doctor-auth.php";
 
                 </a>
 
-                <!-- Manage Course Offerings -->
+                <!-- Assigned Sections -->
                 <a href="manage-course-offerings.php"
                    class="doctor-service-card">
 
@@ -168,11 +167,10 @@ require_once __DIR__ . "/config/doctor-auth.php";
                         🗓️
                     </div>
 
-                    <h3>Manage Course Offerings</h3>
+                    <h3>Assigned Sections</h3>
 
                     <p>
-                        Create course sections, set weekly
-                        schedules, and manage section cancellations.
+                        View assigned sections, weekly meeting times, and enrollments.
                     </p>
 
                     <span class="doctor-card-arrow">

@@ -31,3 +31,7 @@ Install the pinned Python dependencies and build the Daleel index using the [Dal
 Open http://127.0.0.1:8000/api/health to verify the index and Gemini configuration. Keep Daleel bound to localhost and its checkout outside the Apache document root.
 
 The local Daleel installation also supports GROQ_API_KEY and GROQ_MODEL in its .env file. When the Groq key is present, Daleel uses Groq for both answer generation and claim verification. Restart the backend after editing .env. The health endpoint reports the active model in generation_model.
+
+## Admin registration management
+
+See [Registration Management](REGISTRATION-MANAGEMENT.md) for the migration, setup, verification results, and screenshots.

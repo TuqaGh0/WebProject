@@ -29,7 +29,7 @@ function shortDay($day) {
 }
 
 $studentId = (int)$_SESSION['user_id'];
-require_once __DIR__ . '/config/academic-semester.php';
+require_once __DIR__ . '/config/registration-service.php';
 $activeTerm = activeAcademicSemester($pdo);
 $semester = $activeTerm['semester'] ?? '';
 $academicYear = $activeTerm['academic_year'] ?? '';
@@ -63,342 +63,36 @@ if (!$student) {
     exit('Student account not found.');
 }
 
-// Register or drop a course
+// Register or drop using the same semester lock and rules as administrative requests.
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-
-    $token = (string)($_POST['csrf_token'] ?? '');
-
-    if (!hash_equals($_SESSION['registration_csrf'], $token)) {
+    $token = $_POST['csrf_token'] ?? null;
+    if (!is_string($token) || !hash_equals($_SESSION['registration_csrf'], $token)) {
         http_response_code(403);
         exit('Invalid request token.');
     }
-
-    $action = (string)($_POST['action'] ?? '');
-
-    $sectionId = filter_var(
-        $_POST['section_id'] ?? null,
-        FILTER_VALIDATE_INT
-    );
-
-    if (!$sectionId || !in_array($action, ['register', 'drop'], true)) {
-
-        $_SESSION['registration_message'] = 'Invalid registration request.';
-
-    } else {
-
-        try {
-            $pdo->beginTransaction();
-            $lockedTerm = activeAcademicSemester($pdo, true);
-            if (!$lockedTerm || $lockedTerm['id'] !== ($activeTerm['id'] ?? null) || !$lockedTerm['can_register']) {
-                $pdo->rollBack();
-                $_SESSION['registration_message'] = 'Course registration is closed.';
-                header('Location: registration.php', true, 303);
-                exit;
-            }
-
-            // Lock student to prevent simultaneous registration requests
-            $lock = $pdo->prepare("
-                SELECT id, major_id
-                FROM users
-                WHERE id = ?
-                  AND role = 'student'
-                FOR UPDATE
-            ");
-
-            $lock->execute([$studentId]);
-            $lockedStudent = $lock->fetch(PDO::FETCH_ASSOC);
-
-            if (!$lockedStudent) {
-                throw new RuntimeException('Student account not found.');
-            }
-
-            if ($action === 'register') {
-
-                // Check that the section belongs to the current semester
-                $stmt = $pdo->prepare("
-                    SELECT id, course_id, capacity
-                    FROM course_sections
-                    WHERE id = ?
-                      AND semester = ?
-                      AND academic_year = ?
-                ");
-
-                $stmt->execute([
-                    $sectionId,
-                    $semester,
-                    $academicYear
-                ]);
-
-                $section = $stmt->fetch(PDO::FETCH_ASSOC);
-
-                if (!$section) {
-
-                    $result = 'This section is not available for the current semester.';
-
-                } elseif (empty($lockedStudent['major_id'])) {
-
-                    $result = 'Your major has not been assigned yet.';
-
-                } else {
-
-                    $courseId = (int)$section['course_id'];
-                    $majorId = (int)$lockedStudent['major_id'];
-
-                    // Check if course belongs to student's major
-                    $planCheck = $pdo->prepare("
-                        SELECT COUNT(*)
-                        FROM major_courses
-                        WHERE major_id = ?
-                          AND course_id = ?
-                    ");
-
-                    $planCheck->execute([
-                        $majorId,
-                        $courseId
-                    ]);
-
-                    $inStudyPlan = (int)$planCheck->fetchColumn() > 0;
-
-                    // Check if student passed the course previously
-                    $passedCheck = $pdo->prepare("
-                        SELECT COUNT(*)
-                        FROM enrollments e
-                        INNER JOIN grades g
-                            ON g.enrollment_id = e.id
-                        WHERE e.student_id = ?
-                          AND e.course_id = ?
-                          AND g.final_mark >= 60
-                    ");
-
-                    $passedCheck->execute([
-                        $studentId,
-                        $courseId
-                    ]);
-
-                    $alreadyPassed = (int)$passedCheck->fetchColumn() > 0;
-
-                    if (!$inStudyPlan) {
-
-                        $result = 'This course is not part of your study plan.';
-
-                    } elseif ($alreadyPassed) {
-
-                        $result = 'You have already passed this course.';
-
-                    } else {
-
-                        // Prevent duplicate registration in the CURRENT semester
-                        // Previous failed attempts in older semesters are allowed
-                        $check = $pdo->prepare("
-                            SELECT e.id
-                            FROM enrollments e
-                            INNER JOIN course_sections cs
-                                ON cs.id = e.section_id
-                            WHERE e.student_id = ?
-                              AND e.course_id = ?
-                              AND cs.semester = ?
-                              AND cs.academic_year = ?
-                            LIMIT 1
-                        ");
-
-                        $check->execute([
-                            $studentId,
-                            $courseId,
-                            $semester,
-                            $academicYear
-                        ]);
-
-                        if ($check->fetch()) {
-
-                            $result = 'You are already registered in this course for the current semester.';
-
-                        } else {
-
-                            // Section must have scheduled meetings
-                            $meetingCheck = $pdo->prepare("
-                                SELECT COUNT(*)
-                                FROM section_meetings
-                                WHERE section_id = ?
-                            ");
-
-                            $meetingCheck->execute([$sectionId]);
-
-                            if ((int)$meetingCheck->fetchColumn() === 0) {
-
-                                $result = 'This section has no scheduled meetings yet.';
-
-                            } else {
-
-                                // Check schedule conflicts
-                                $conflictStmt = $pdo->prepare("
-                                    SELECT
-                                        c.course_code,
-                                        sm_old.day_of_week,
-                                        sm_old.start_time,
-                                        sm_old.end_time
-                                    FROM section_meetings sm_new
-
-                                    INNER JOIN section_meetings sm_old
-                                        ON sm_new.day_of_week = sm_old.day_of_week
-                                       AND sm_new.start_time < sm_old.end_time
-                                       AND sm_new.end_time > sm_old.start_time
-
-                                    INNER JOIN enrollments e
-                                        ON e.section_id = sm_old.section_id
-
-                                    INNER JOIN course_sections cs_old
-                                        ON cs_old.id = e.section_id
-
-                                    INNER JOIN courses c
-                                        ON c.id = cs_old.course_id
-
-                                    WHERE sm_new.section_id = ?
-                                      AND e.student_id = ?
-                                      AND cs_old.semester = ?
-                                      AND cs_old.academic_year = ?
-                                    LIMIT 1
-                                ");
-
-                                $conflictStmt->execute([
-                                    $sectionId,
-                                    $studentId,
-                                    $semester,
-                                    $academicYear
-                                ]);
-
-                                $conflict = $conflictStmt->fetch(PDO::FETCH_ASSOC);
-
-                                if ($conflict) {
-
-                                    $result = 'Schedule conflict with ' .
-                                        $conflict['course_code'] . ' on ' .
-                                        $conflict['day_of_week'] . ' (' .
-                                        formatTime($conflict['start_time']) . ' - ' .
-                                        formatTime($conflict['end_time']) . ').';
-
-                                } else {
-
-                                    // Lock section and check seats
-                                    $sectionLock = $pdo->prepare("
-                                        SELECT id, capacity
-                                        FROM course_sections
-                                        WHERE id = ?
-                                        FOR UPDATE
-                                    ");
-
-                                    $sectionLock->execute([$sectionId]);
-                                    $locked = $sectionLock->fetch(PDO::FETCH_ASSOC);
-
-                                    $countStmt = $pdo->prepare("
-                                        SELECT COUNT(*)
-                                        FROM enrollments
-                                        WHERE section_id = ?
-                                    ");
-
-                                    $countStmt->execute([$sectionId]);
-                                    $enrolled = (int)$countStmt->fetchColumn();
-
-                                    if (
-                                        !$locked ||
-                                        $enrolled >= (int)$locked['capacity']
-                                    ) {
-
-                                        $result = 'This section is full.';
-
-                                    } else {
-
-                                        // Insert a NEW enrollment
-                                        // Old failed attempts and grades remain unchanged
-                                        $insert = $pdo->prepare("
-                                            INSERT INTO enrollments
-                                                (student_id, course_id, section_id)
-                                            VALUES (?, ?, ?)
-                                        ");
-
-                                        $insert->execute([
-                                            $studentId,
-                                            $courseId,
-                                            $sectionId
-                                        ]);
-
-                                        $result = 'Course registered successfully.';
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-
-            } else {
-
-                // Prevent dropping courses with finalized grades
-                $gradeCheck = $pdo->prepare("
-                    SELECT COUNT(*)
-                    FROM enrollments e
-                    INNER JOIN grades g
-                        ON g.enrollment_id = e.id
-                    INNER JOIN course_sections cs
-                        ON cs.id = e.section_id
-                    WHERE e.student_id = ?
-                      AND e.section_id = ?
-                      AND cs.semester = ?
-                      AND cs.academic_year = ?
-                      AND g.final_mark IS NOT NULL
-                ");
-
-                $gradeCheck->execute([
-                    $studentId,
-                    $sectionId,
-                    $semester,
-                    $academicYear
-                ]);
-
-                if ((int)$gradeCheck->fetchColumn() > 0) {
-
-                    $result = 'You cannot drop a course with a finalized grade.';
-
-                } else {
-
-                    $stmt = $pdo->prepare("
-                        DELETE e
-                        FROM enrollments e
-                        INNER JOIN course_sections cs
-                            ON cs.id = e.section_id
-                        WHERE e.student_id = ?
-                          AND e.section_id = ?
-                          AND cs.semester = ?
-                          AND cs.academic_year = ?
-                    ");
-
-                    $stmt->execute([
-                        $studentId,
-                        $sectionId,
-                        $semester,
-                        $academicYear
-                    ]);
-
-                    $result = $stmt->rowCount()
-                        ? 'Course dropped successfully.'
-                        : 'Registration not found.';
-                }
-            }
-
-            $pdo->commit();
-            $_SESSION['registration_message'] = $result;
-
-        } catch (Throwable $e) {
-
-            if ($pdo->inTransaction()) {
-                $pdo->rollBack();
-            }
-
-            error_log('Registration error: ' . $e->getMessage());
-
-            $_SESSION['registration_message'] =
-                'Could not complete the request. Please try again.';
+    try {
+        $action = $_POST['action'] ?? '';
+        if (!in_array($action, ['register', 'drop'], true)) {
+            throw new DomainException('Invalid registration request.');
         }
+        $pdo->beginTransaction();
+        $lockedTerm = activeAcademicSemester($pdo, true);
+        if (!$lockedTerm || $lockedTerm['id'] !== ($activeTerm['id'] ?? null)) {
+            throw new DomainException('The active semester changed. Please try again.');
+        }
+        registrationChange($pdo, $lockedTerm, $action, $studentId, registrationId($_POST['section_id'] ?? null));
+        $pdo->commit();
+        $_SESSION['registration_message'] = $action === 'register' ? 'Course registered successfully.' : 'Course dropped successfully.';
+    } catch (Throwable $e) {
+        if ($pdo->inTransaction()) {
+            $pdo->rollBack();
+        }
+        if (!$e instanceof DomainException) {
+            error_log('Registration error: ' . $e->getMessage());
+        }
+        $_SESSION['registration_message'] = $e instanceof DomainException
+            ? $e->getMessage() : 'Could not complete the request. Please try again.';
     }
-
     header('Location: registration.php', true, 303);
     exit;
 }
@@ -435,6 +129,7 @@ if (!empty($student['major_id'])) {
         WHERE cs.semester = ?
           AND cs.academic_year = ?
           AND mc.major_id = ?
+          AND EXISTS (SELECT 1 FROM course_offerings o WHERE o.course_id = c.id AND o.semester_id = ?)
 
           AND NOT EXISTS (
               SELECT 1
@@ -453,6 +148,7 @@ if (!empty($student['major_id'])) {
         $semester,
         $academicYear,
         $student['major_id'],
+        $activeTerm['id'] ?? 0,
         $studentId
     ]);
 

@@ -1,6 +1,6 @@
-
 <?php
-session_start();
+require_once __DIR__ . '/config/session.php';
+portalSession();
 
 require_once __DIR__ . '/config/db.php';
 
@@ -21,7 +21,7 @@ if (!$userId || !$submissionId) {
 $userStmt = $pdo->prepare("
     SELECT role
     FROM users
-    WHERE id = ?
+    WHERE id = ? AND is_active = 1
 ");
 
 $userStmt->execute([$userId]);

@@ -30,6 +30,6 @@ function requirePortalRole(string $role): void
         $_SESSION = [];
     }
 
-    header('Location: /Smart-University-Portal/login.html');
+   header('Location: /WebProject/login.html');
     exit;
 }

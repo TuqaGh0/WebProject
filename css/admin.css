@@ -13,14 +13,20 @@
 }
 
 .admin-sign-out {
-    background: transparent;
-    color: #fff;
-    border: 1px solid #93c5fd;
-    border-radius: 8px;
+    background: transparent !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 0;
     padding: .55rem .85rem;
     font: inherit;
     font-size: 14px;
+    font-weight: 700;
     cursor: pointer;
+}
+
+.admin-sign-out:hover {
+    background: transparent !important;
+    text-decoration: underline;
 }
 
 .admin-sign-out:hover {
@@ -237,4 +243,80 @@
 
 .admin-management-card .admin-button {
     margin-top: auto;
+}
+.admin-portal .admin-navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 4%;
+}
+
+.admin-navbar .logo {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.admin-navbar .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px 18px;
+    flex: 1;
+}
+
+.admin-navbar .nav-links a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.admin-navbar .nav-links a:hover {
+    color: #bfdbfe;
+}
+
+.admin-navbar .nav-links form {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 1100px) {
+    .admin-navbar .nav-links {
+        flex-basis: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-navbar .nav-links {
+        gap: 12px;
+    }
+
+    .admin-navbar .nav-links a {
+        font-size: 13px;
+    }
+}
+.admin-portal .admin-navbar form button,
+.admin-portal .admin-navbar button[type="submit"] {
+    border: none !important;
+    outline: none;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    color: white !important;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-portal .admin-navbar button:hover {
+    text-decoration: underline;
+}
+
+.admin-portal .admin-navbar button:focus-visible {
+    outline: 2px solid white;
 }

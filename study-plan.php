@@ -171,8 +171,7 @@ function semesterLabel($semester) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Study Plan | Smart University</title>
-
-    <style>
+<style>
         * {
             box-sizing: border-box;
         }
@@ -450,22 +449,25 @@ function semesterLabel($semester) {
                 font-size: 25px;
             }
         }
+
+        #main-navbar { padding: 20px 2.5%; gap: 30px; }
+        #main-navbar .logo { white-space: nowrap; flex-shrink: 0; font-size: 26px; }
+        #main-navbar .nav-links { flex: 1; gap: 12px; min-width: 0; justify-content: space-between; }
+        #main-navbar .nav-links a { white-space: nowrap; margin: 0; font-size: 16px; }
+        @media (min-width: 1100px) {
+            #main-navbar { flex-wrap: nowrap; }
+            #main-navbar .nav-links { flex-wrap: nowrap; overflow-x: auto; }
+        }
+        @media (max-width: 1099px) {
+            #main-navbar { flex-direction: column; }
+            #main-navbar .nav-links { justify-content: center; flex-wrap: wrap; }
+        }
     </style>
 </head>
 
 <body>
 
-    <nav class="navbar">
-        <a href="dashboard.php" class="logo">🎓 Smart University</a>
-
-        <div class="nav-links">
-            <a href="dashboard.php">Dashboard</a>
-            <a href="registration.php">Registration</a>
-            <a href="courses.php">My Courses</a>
-            <a href="transcript.php">Transcript</a>
-            <a href="gpa.php">GPA Calculator</a>
-        </div>
-    </nav>
+    <header class="navbar" id="main-navbar"></header>
 
     <div class="container">
 
@@ -630,5 +632,23 @@ function semesterLabel($semester) {
 
     </div>
 
+    <script src="js/navbar.js"></script>
+    <script>
+        function sizeStudyPlanNavbar() {
+            const bar = document.getElementById('main-navbar');
+            const nav = bar.querySelector('.nav-links');
+            const logo = bar.querySelector('.logo');
+            if (!nav || !logo) return;
+            const wide = window.innerWidth >= 1100;
+            bar.style.setProperty('gap', '30px', 'important');
+            bar.style.setProperty('padding', '20px 2.5%', 'important');
+            logo.style.setProperty('font-size', '26px', 'important');
+            nav.style.setProperty('flex', '1', 'important');
+            nav.style.setProperty('justify-content', wide ? 'space-between' : 'center', 'important');
+            nav.querySelectorAll('a').forEach(a => a.style.setProperty('font-size', '16px', 'important'));
+        }
+        document.addEventListener('DOMContentLoaded', sizeStudyPlanNavbar);
+        window.addEventListener('resize', () => requestAnimationFrame(sizeStudyPlanNavbar));
+    </script>
 </body>
 </html>
